@@ -3,7 +3,16 @@
 % NOTE: THIS IS THE CURRENT VERSION THAT IS USED TO PERFORM FBA ON STAGE 0
 % - 6 AND HI
 
-% Last updated on 20251117 by Matt Tan (MLT)
+% CHANGELOG:
+% Last updated on 20251204 by Matt Tan (MLT)
+%  Corrected the PCA plot - now correctly transposes and plots scores
+%  instead of loadings
+
+% Corrected stage 3 differential gene expression data - it was literally
+% the same file as stage 2 before
+
+% Corrected stage 6 DEG data - it was previously set to cutoff at p = 0.05
+% instead of 0.01 like every other DEG file
 
 %Purpose of this script is to perform gene regulated FBA on all stages of
 %stem cell derived islets to derive baselines metabolic pathways.
@@ -32,8 +41,11 @@
 
 %% Initialization. Make sure everything you need is in one folder
 
-% cd('C:\Users\tanml\cobratoolbox') %do not need
+if (exist('optimizeCbModel') == 2)
+    disp('COBRA Toolbox is already initialized');
+else
 initCobraToolbox %load COBRA
+end
 
 selpath = uigetdir('','Select the directory with all of your files'); %select directory containing your files
 cd(selpath); %make that directory the current directory
@@ -83,22 +95,22 @@ recongeneids = regexprep(model0.genes, '_\S*$', '');
 recongeneids = str2double(recongeneids);
 
 %% SET DEFAULT BOUNDS AND EXCHANGE REACTION CONSTRAINTS
-%this is what Jess had, I have no idea where they came from. Appear to be
-%based on the media? Different stages use different medias, so may be worth
-%digging deeper into this.
-
 %Change the lowerbounds to a negative number to represent uptake from the
 %media. Positive numbers here would indicate secretion. To completely open
 %up (unrestrict) nutrient uptake, set lowerbound to something high (like
 %negative 1000).
 
-model0 = default_bounds_nickles(model0); %this is for testing nickle's bounds
+model0 = default_bounds_nickles(model0); % these are bounds used by Nickels
 %model0 = set_exchange_bounds(model0); %these are our previous bounds
 
 
 %% Load differentially expressed genes from DESeq2
+% Load DEGs, and find which genes actually exist in the model. Note that we
+% are using a p value cutoff of 0.01 (previous HI vs S6 used 0.05 for some
+% reason).
+
 % HI vs S6
-ddsgenes = readtable('ddsgenes.csv');
+ddsgenes = readtable('ddsgenes_v2.csv'); % Updated DEGs, p-val 0.01 cutoff
 ddsgenesid = ddsgenes(:,1);
 ddsgenesmat = table2array(ddsgenesid);
 diffgeneind = ismember(ddsgenesmat,recongeneids); %Make sure our genes actually exist in the model
@@ -128,7 +140,6 @@ ddsgenesmatS0 = table2array(ddsgenesidS0);
 diffgeneindS0 = ismember(ddsgenesmatS0,recongeneids);
 diffindS0 = find(diffgeneindS0==1); 
 RECONddsgenesS0 = ddsgenesS0(diffindS0,:); 
-% writetable(RECONddsgenesS0,'C:/Users/jlkin/OneDrive/Documents/Research/Metabolism Project/RECONddsgenesS0.csv')
 
 % HI vs S1
 ddsgenesS1 = readtable('ddsgenesS1.csv');
@@ -137,7 +148,6 @@ ddsgenesmatS1 = table2array(ddsgenesidS1);
 diffgeneindS1 = ismember(ddsgenesmatS1,recongeneids);
 diffindS1 = find(diffgeneindS1==1); 
 RECONddsgenesS1 = ddsgenesS1(diffindS1,:); 
-% writetable(RECONddsgenesS1,'C:/Users/jlkin/OneDrive/Documents/Research/Metabolism Project/RECONddsgenesS1.csv')
 
 % HI vs S2
 ddsgenesS2 = readtable('ddsgenesS2.csv');
@@ -146,16 +156,14 @@ ddsgenesmatS2 = table2array(ddsgenesidS2);
 diffgeneindS2 = ismember(ddsgenesmatS2,recongeneids);
 diffindS2 = find(diffgeneindS2==1); 
 RECONddsgenesS2 = ddsgenesS2(diffindS2,:); 
-% writetable(RECONddsgenesS2,'C:/Users/jlkin/OneDrive/Documents/Research/Metabolism Project/RECONddsgenesS2.csv')
 
 % HI vs S3
-ddsgenesS3 = readtable('ddsgenesS3.csv');
+ddsgenesS3 = readtable('ddsgenesS3_v2.csv');
 ddsgenesidS3 = ddsgenesS3(:,1);
 ddsgenesmatS3 = table2array(ddsgenesidS3);
 diffgeneindS3 = ismember(ddsgenesmatS3,recongeneids);
 diffindS3 = find(diffgeneindS3==1); 
 RECONddsgenesS3 = ddsgenesS3(diffindS3,:); 
-% writetable(RECONddsgenesS3,'C:/Users/jlkin/OneDrive/Documents/Research/Metabolism Project/RECONddsgenesS3.csv')
 
 % HI vs S4
 ddsgenesS4 = readtable('ddsgenesS4.csv');
@@ -164,7 +172,6 @@ ddsgenesmatS4 = table2array(ddsgenesidS4);
 diffgeneindS4 = ismember(ddsgenesmatS4,recongeneids);
 diffindS4 = find(diffgeneindS4==1); 
 RECONddsgenesS4 = ddsgenesS4(diffindS4,:); 
-% writetable(RECONddsgenesS4,'C:/Users/jlkin/OneDrive/Documents/Research/Metabolism Project/RECONddsgenesS4.csv')
 
 % HI vs S5
 ddsgenesS5 = readtable('ddsgenesS5.csv');
@@ -173,7 +180,6 @@ ddsgenesmatS5 = table2array(ddsgenesidS5);
 diffgeneindS5 = ismember(ddsgenesmatS5,recongeneids);
 diffindS5 = find(diffgeneindS5==1); 
 RECONddsgenesS5 = ddsgenesS5(diffindS5,:); 
-% writetable(RECONddsgenesS5,'C:/Users/jlkin/OneDrive/Documents/Research/Metabolism Project/RECONddsgenesS5.csv')
 
 % HI vs WY
 ddsgenesWY = readtable('ddsgenes_hI_WY.csv');
@@ -182,7 +188,6 @@ ddsgenesmatWY = table2array(ddsgenesidWY);
 diffgeneindWY = ismember(ddsgenesmatWY,recongeneids);
 diffindWY = find(diffgeneindWY==1); 
 RECONddsgenesWY = ddsgenesWY(diffindWY,:); 
-% writetable(RECONddsgenesS5,'C:/Users/jlkin/OneDrive/Documents/Research/Metabolism Project/RECONddsgenesS5.csv')
 
 % HI vs Vehicle
 ddsgenesVY = readtable('ddsgenes_hI_vehicle.csv');
@@ -191,8 +196,6 @@ ddsgenesmatVY = table2array(ddsgenesidVY);
 diffgeneindVY = ismember(ddsgenesmatVY,recongeneids);
 diffindVY = find(diffgeneindVY==1); 
 RECONddsgenesVY = ddsgenesVY(diffindVY,:); 
-% writetable(RECONddsgenesS5,'C:/Users/jlkin/OneDrive/Documents/Research/Metabolism Project/RECONddsgenesS5.csv')
-
 
 %% Generate list of up and downregulated genes for each pairing
 % Uses a helper function and associated each gene with it's Log2FC. Make
@@ -236,26 +239,16 @@ log2FC_t = 1; %By default we use log2FC threshold of 1, but can change
 [offreactionsS5, kappaS5] = process_downregulated_genes(RECONddsgenesS5, recongeneids, model0, log2FC_t);
 [onreactionsS5, rhoS5] = process_upregulated_genes(RECONddsgenesS5, recongeneids, model0, log2FC_t);
 
-%% Scaling for rho and kappa, do not use if not needed!!!
-%From my testing, doesn't change too much, but it does make the S6 specific
-%PCA look a lot better. Could be worth exploring scaling.
-
-%kappaS6 = kappaS6*0.01;
-%kappaS6g = kappaS6g*0.01;
-%kappaS6b = kappaS6b*0.01;
-%kappaS0 = kappaS0*0.01;
-%kappaS1 = kappaS1*0.01;
-%kappaS2 = kappaS2*0.01;
-%kappaS3 = kappaS3*0.01;
-%kappaS4 = kappaS4*0.01;
-%kappaS5 = kappaS5*0.01;
-
 %% Convert gene names to reactions while keeping log2FC.
 
 % Uses a helper script to pre convert genes to reactions, keeping the
 % associated log2FC. If one reaction is affected by multiple genes, keep
 % the lower log2FC value. Also, kappa needs to be positive values, not
 % negative log2FC, so we use the absolute value here.
+
+% Because we're using uniform weighting, the aggregation method (currently
+% set to 'min') doesn't mean anything. This would be used if we decide to
+% try and implement gene-specific log2FC
 
 [onreactionsS6_r, rhoS6_r] = mapGenesToReactions(model0, onreactionsS6, rhoS6, 'min');
 [offreactionsS6_r, kappaS6_r] = mapGenesToReactions(model0, offreactionsS6, abs(kappaS6), 'min');
@@ -365,8 +358,6 @@ rhohi = 1;
 fluxtab = table(fluxr10, fluxr11, fluxr12, fluxr13, fluxr14, fluxr15,...
     fluxr16a, fluxr1hi); %use this for all stages
 
-%fluxtab = table(fluxr14, fluxr15, fluxr16a, fluxr1hi); % Use this for just the late stages
-
 fluxtab6 = table(fluxr16a,fluxr16g, fluxr16b, fluxr1hi); %this is for good vs bad comparisons
 
 fluxtab6gb = table(fluxr16g, fluxr16b, fluxr1hi);
@@ -375,14 +366,34 @@ fluxtab.Properties.VariableNames = ["S0","S1","S2","S3","S4","S5","S6","HI"];
 fluxtab6.Properties.VariableNames = ["S6","S6 good","S6 bad","HI"];
 fluxtab6gb.Properties.VariableNames = ["S6 good", "S6 bad", "HI"];
 
+%% Filter out reactions with no activity (all zeros)
+% Convert to array for easier manipulation
+fluxtab_array = table2array(fluxtab);
+fluxtab6_array = table2array(fluxtab6);
+fluxtab6gb_array = table2array(fluxtab6gb);
+
+% Option 1: Remove rows where ALL values are zero
+active_reactions = any(fluxtab_array ~= 0, 2);
+fluxtab_filtered = fluxtab(active_reactions, :);
+
+active_reactions6 = any(fluxtab6_array ~= 0, 2);
+fluxtab6_filtered = fluxtab6(active_reactions6, :);
+
+active_reactions6gb = any(fluxtab6gb_array ~= 0, 2);
+fluxtab6gb_filtered = fluxtab6gb(active_reactions6gb, :);
+
+% Display how many reactions were filtered out
+fprintf('Reactions filtered from fluxtab: %d out of %d\n', sum(~active_reactions), height(fluxtab));
+fprintf('Reactions filtered from fluxtab6: %d out of %d\n', sum(~active_reactions6), height(fluxtab6));
+fprintf('Reactions filtered from fluxtab6gb: %d out of %d\n', sum(~active_reactions6gb), height(fluxtab6gb));
 
 %% PCA on flux values
 
-% All stages comparison
-fluxtab_2 = table2array(fluxtab);
+% All stages comparison - USE FILTERED DATA
+fluxtab_2 = table2array(fluxtab_filtered)';
 [fluxcoeff, fluxscores, ~, ~, explained] = pca(fluxtab_2);
-comp1scores = fluxcoeff(:,1);
-comp2scores = fluxcoeff(:,2); 
+comp1scores = fluxscores(:,1);
+comp2scores = fluxscores(:,2); 
 
 colors = [
     0.5 0.5 0.5   % S0 - gray
@@ -408,16 +419,16 @@ for i = 1:numel(x)
 end
 legend(h, labels)
 
-title('PCA')
+title('PCA - Active Reactions Only')
 xlabel('PC1')
 ylabel('PC2')
 hold off
 
-%Just human and 6 all, good and bad
-fluxtab6_2 = table2array(fluxtab6);
+%Just human and 6 all, good and bad - USE FILTERED DATA
+fluxtab6_2 = table2array(fluxtab6_filtered)';
 [fluxcoeff6, fluxscores6, ~, ~, explained6] = pca(fluxtab6_2);
-comp1scores6 = fluxcoeff6(:,1);
-comp2scores6 = fluxcoeff6(:,2);
+comp1scores6 = fluxscores6(:,1);
+comp2scores6 = fluxscores6(:,2);
 
 colors = [
     0 0 1         % S6 - blue
@@ -437,16 +448,16 @@ for i = 1:numel(x)
     h(i) = scatter(x(i), y(i), 100, colors(i,:), 'filled');
 end
 legend(h, labels)
-title('PCA')
+title('PCA - Active Reactions Only')
 xlabel('PC1')
 ylabel('PC2')
 hold off
 
-%Just human and S6 good and bad
-fluxtab6gb_2 = table2array(fluxtab6gb);
+%Just human and S6 good and bad - USE FILTERED DATA
+fluxtab6gb_2 = table2array(fluxtab6gb_filtered)';
 [fluxcoeff6gb, fluxscores6gb, ~, ~, explained6gb] = pca(fluxtab6gb_2);
-comp1scores6gb = fluxcoeff6gb(:,1);
-comp2scores6gb = fluxcoeff6gb(:,2);
+comp1scores6gb = fluxscores6gb(:,1);
+comp2scores6gb = fluxscores6gb(:,2);
 
 colors = [
     0 0 1         % S6 good - blue
@@ -465,7 +476,7 @@ for i = 1:numel(x)
     h(i) = scatter(x(i), y(i), 100, colors(i,:), 'filled');
 end
 legend(h, labels)
-title('PCA')
+title('PCA - Active Reactions Only')
 xlabel('PC1')
 ylabel('PC2')
 hold off
@@ -808,5 +819,6 @@ for rxn_idx = 1:length(target_indices)
                 reaction_distances(rxn_idx, ko_idx), improvement_pct);
     end
 end
+
 
 
