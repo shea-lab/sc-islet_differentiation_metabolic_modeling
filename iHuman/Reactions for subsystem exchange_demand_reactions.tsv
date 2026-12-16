@@ -1,0 +1,1001 @@
+Reaction ID	Equation	Genes	Compartment
+MAR00564	1-Acyl Phosphoglycerol [e] ⇔ 		Extracellular ⇔ 
+MAR00565	Fatty Acid 9-Cis-Retinol [e] ⇔ 		Extracellular ⇔ 
+MAR00566	adrenic acid [e] ⇔ 		Extracellular ⇔ 
+MAR00567	eicosanoate [e] ⇔ 		Extracellular ⇔ 
+MAR00570	Beta-Tocopherol [e] ⇔ 		Extracellular ⇔ 
+MAR00571	DPA [e] ⇔ 		Extracellular ⇔ 
+MAR00572	ceramide-1P pool [e] ⇔ 		Extracellular ⇔ 
+MAR00574	1,2-diacylglycerol-LD-TAG pool [e] ⇔ 		Extracellular ⇔ 
+MAR00575	(4Z,7Z,10Z,13Z,16Z)-DPA [e] ⇔ 		Extracellular ⇔ 
+MAR00576	dihomo-gamma-linolenate [e] ⇔ 		Extracellular ⇔ 
+MAR00577	omega-3-arachidonic acid [e] ⇔ 		Extracellular ⇔ 
+MAR00583	elaidate [e] ⇔ 		Extracellular ⇔ 
+MAR00585	Ley Glycolipid [e] ⇔ 		Extracellular ⇔ 
+MAR00595	Leb Glycolipid [e] ⇔ 		Extracellular ⇔ 
+MAR00603	(S)-Glycerate [e] ⇔ 		Extracellular ⇔ 
+MAR00606	glycogenin G4G7 [e] ⇔ 		Extracellular ⇔ 
+MAR00609	Glycogen, Structure 5 (Glycogenin-2[1,4-Glc]) [e] ⇔ 		Extracellular ⇔ 
+MAR00617	palmitolate [e] ⇔ 		Extracellular ⇔ 
+MAR00618	cerotic acid [e] ⇔ 		Extracellular ⇔ 
+MAR00619	histamine [e] ⇔ 		Extracellular ⇔ 
+MAR00620	margaric acid [e] ⇔ 		Extracellular ⇔ 
+MAR00621	lignocerate [e] ⇔ 		Extracellular ⇔ 
+MAR00624	(6Z,9Z)-octadecadienoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR00626	gamma-linolenate [e] ⇔ 		Extracellular ⇔ 
+MAR00628	2-lysolecithin pool [e] ⇔ 		Extracellular ⇔ 
+MAR00637	nervonic acid [e] ⇔ 		Extracellular ⇔ 
+MAR00639	stearate [e] ⇔ 		Extracellular ⇔ 
+MAR00650	oleate [e] ⇔ 		Extracellular ⇔ 
+MAR00655	PC-LD pool [e] ⇔ 		Extracellular ⇔ 
+MAR00658	PG-CL pool [e] ⇔ 		Extracellular ⇔ 
+MAR00661	PS-LD pool [e] ⇔ 		Extracellular ⇔ 
+MAR00662	pentadecylic acid [e] ⇔ 		Extracellular ⇔ 
+MAR00666	retinyl-ester [e] ⇔ 		Extracellular ⇔ 
+MAR00693	9-cis-retinol [e] ⇔ 		Extracellular ⇔ 
+MAR00695	stearidonic acid [e] ⇔ 		Extracellular ⇔ 
+MAR00697	(6Z,9Z,12Z,15Z,18Z,21Z)-THA [e] ⇔ 		Extracellular ⇔ 
+MAR00699	(6Z,9Z,12Z,15Z,18Z)-TPA [e] ⇔ 		Extracellular ⇔ 
+MAR00700	(9Z,12Z,15Z,18Z)-TTA [e] ⇔ 		Extracellular ⇔ 
+MAR00711	Cholesterol Ester [e] ⇔ 		Extracellular ⇔ 
+MAR00720	cholest-5-ene-3beta,7alpha,24(S)-triol [e] ⇔ 		Extracellular ⇔ 
+MAR01869	4-aminobutanal [e] ⇔ 		Extracellular ⇔ 
+MAR01871	6-[(1S,2R)-1,2-dihydroxy-3-triphosphooxypropyl]-7,8-dihydropterin [e] ⇔ 		Extracellular ⇔ 
+MAR01873	CTP [e] ⇔ 		Extracellular ⇔ 
+MAR01922	DHAP [e] ⇔ 		Extracellular ⇔ 
+MAR01938	dTTP [e] ⇔ 		Extracellular ⇔ 
+MAR01954	isomaltose [e] ⇔ 		Extracellular ⇔ 
+MAR01955	3-keto-beta-D-galactose [e] ⇔ 		Extracellular ⇔ 
+MAR01957	3-ketolactose [e] ⇔ 		Extracellular ⇔ 
+MAR01965	coproporphyrinogen I [e] ⇔ 		Extracellular ⇔ 
+MAR01972	GM2 [e] ⇔ 		Extracellular ⇔ 
+MAR01975	GM1 [e] ⇔ 		Extracellular ⇔ 
+MAR01984	PRPP [e] ⇔ 		Extracellular ⇔ 
+MAR04094	prostaglandin I2 [e] ⇔ 		Extracellular ⇔ 
+MAR04096	CDP [e] ⇔ 		Extracellular ⇔ 
+MAR04100	L-3-cyanoalanine [e] ⇔ 		Extracellular ⇔ 
+MAR04102	antichymotrypsin [e] ⇔ 		Extracellular ⇔ 
+MAR04104	antitrypsin [e] ⇔ 		Extracellular ⇔ 
+MAR04117	fibrinogen [e] ⇔ 		Extracellular ⇔ 
+MAR04119	haptoglobin [e] ⇔ 		Extracellular ⇔ 
+MAR04138	prothrombin [e] ⇔ 		Extracellular ⇔ 
+MAR04140	[apotransferin] [e] ⇔ 		Extracellular ⇔ 
+MAR04142	chitobiose [e] ⇔ 		Extracellular ⇔ 
+MAR04146	taurolithocholate [e] ⇔ 		Extracellular ⇔ 
+MAR04150	tauroursodeoxycholate [e] ⇔ 		Extracellular ⇔ 
+MAR04153	sulfochenodeoxycholate [e] ⇔ 		Extracellular ⇔ 
+MAR04157	S-glutathionyl-2-4-dinitrobenzene [e] ⇔ 		Extracellular ⇔ 
+MAR04161	S-glutathionyl-ethacrynic acid [e] ⇔ 		Extracellular ⇔ 
+MAR04173	ursodeoxycholate [e] ⇔ 		Extracellular ⇔ 
+MAR04178	sulfoglycolithocholate [e] ⇔ 		Extracellular ⇔ 
+MAR04195	reverse triiodthyronine [e] ⇔ 		Extracellular ⇔ 
+MAR04203	prostaglandin A1 [e] ⇔ 		Extracellular ⇔ 
+MAR04215	prostaglandin B1 [e] ⇔ 		Extracellular ⇔ 
+MAR04217	prostaglandin B2 [e] ⇔ 		Extracellular ⇔ 
+MAR04221	prostaglandin C1 [e] ⇔ 		Extracellular ⇔ 
+MAR04223	prostaglandin C2 [e] ⇔ 		Extracellular ⇔ 
+MAR04226	prostaglandin D1 [e] ⇔ 		Extracellular ⇔ 
+MAR04236	prostaglandin F2beta [e] ⇔ 		Extracellular ⇔ 
+MAR04238	prostaglandin G2 [e] ⇔ 		Extracellular ⇔ 
+MAR04240	malonyl-CoA [e] ⇔ 		Extracellular ⇔ 
+MAR04247	eicosanoyl-CoA [e] ⇔ 		Extracellular ⇔ 
+MAR04256	CoA [e] ⇔ 		Extracellular ⇔ 
+MAR04258	3-oxodocosanoyl-CoA [e] ⇔ 		Extracellular ⇔ 
+MAR04272	spermine monoaldehyde [e] ⇔ 		Extracellular ⇔ 
+MAR04292	spermidine monoaldehyde 1 [e] ⇔ 		Extracellular ⇔ 
+MAR04293	maltopentaose [e] ⇔ 		Extracellular ⇔ 
+MAR04305	neocasomorphin [e] ⇔ 		Extracellular ⇔ 
+MAR04307	neocasomorphin (1-5) [e] ⇔ 		Extracellular ⇔ 
+MAR04309	apelin-13 [e] ⇔ 		Extracellular ⇔ 
+MAR04311	apelin-(1-12) [e] ⇔ 		Extracellular ⇔ 
+MAR04341	kinetensin [e] ⇔ 		Extracellular ⇔ 
+MAR04349	kinetensin 1-7 [e] ⇔ 		Extracellular ⇔ 
+MAR04353	kinetensin 1-8 [e] ⇔ 		Extracellular ⇔ 
+MAR04359	neuromedin N(1-4) [e] ⇔ 		Extracellular ⇔ 
+MAR04361	kinetensin 1-3 [e] ⇔ 		Extracellular ⇔ 
+MAR04364	N-acetyl-seryl-aspartyl-lysyl-proline [e] ⇔ 		Extracellular ⇔ 
+MAR04369	lysyl-proline [e] ⇔ 		Extracellular ⇔ 
+MAR04374	hypochlorite [e] ⇔ 		Extracellular ⇔ 
+MAR04378	gamma-CEHC-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR04380	gamma-carboxyethyl-hydroxychroman [e] ⇔ 		Extracellular ⇔ 
+MAR04382	UDP-galactose [e] ⇔ 		Extracellular ⇔ 
+MAR04384	ceramide pool [e] ⇔ 		Extracellular ⇔ 
+MAR04389	D-galactosyl-N-acylsphingosine [e] ⇔ 		Extracellular ⇔ 
+MAR04392	alloxan [e] ⇔ 		Extracellular ⇔ 
+MAR04395	CDP-ethanolamine [e] ⇔ 		Extracellular ⇔ 
+MAR04405	alpha-CEHC-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR04407	3-carboxy-alpha-chromanol [e] ⇔ 		Extracellular ⇔ 
+MAR04409	hepoxilin A3 [e] ⇔ 		Extracellular ⇔ 
+MAR04815	3-Hydroxy Butyryl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04820	3-Hydroxydodecanoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04821	3-Hydroxydecanoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04823	3-Hydroxyhexadecanoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04824	3-Hydroxy-Isovaleryl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04825	3-Hydroxyoctadecadienoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04826	3-Hydroxyoctadecanoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04827	3-Hydroxy-Octadecenoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04828	3-Hydroxy-Tetradecanoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04853	3-Hydroxy Trans5,8Tetradecadienoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04857	Decenoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04859	Decanoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04866	Sebacoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04869	Dodecanedioyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04884	Hexadecanedioic Acid Mono-L-Carnitine Ester [e] ⇔ 		Extracellular ⇔ 
+MAR04886	malonyl-carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04891	Succinyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04897	Glutaryl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04899	Hexanoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04901	Adipoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04909	Octenoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04918	L-octanoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04923	dodecanoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04925	Decadienoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04927	cis-erucic acid [e] ⇔ 		Extracellular ⇔ 
+MAR04929	behenic acid [e] ⇔ 		Extracellular ⇔ 
+MAR04943	Isovaleryl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR04950	Tetradecadienoyl Carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR07112	aflatoxin B1 [e] ⇔ 		Extracellular ⇔ 
+MAR07116	bromobenzene [e] ⇔ 		Extracellular ⇔ 
+MAR07122	1-nitronaphthalene [e] ⇔ 		Extracellular ⇔ 
+MAR07124	1,1-dichloroethylene [e] ⇔ 		Extracellular ⇔ 
+MAR07126	1,2-dibromoethane [e] ⇔ 		Extracellular ⇔ 
+MAR08386	trans-4-hydroxy-L-proline [e] ⇔ 		Extracellular ⇔ 
+MAR08400	cobamide-coenzyme [e] ⇔ 		Extracellular ⇔ 
+MAR08422	D-alanyl-D-alanine [e] ⇔ 		Extracellular ⇔ 
+MAR08423	Beta-Glucans [e] ⇔ 		Extracellular ⇔ 
+MAR08644	carnosine [e] ⇔ 		Extracellular ⇔ 
+MAR08646	3alpha,12alpha-dihydroxy-5beta-cholanate [e] ⇔ 		Extracellular ⇔ 
+MAR08647	Beta Glucan-Glycocholate Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08649	Beta Glucan-Taurocholic Acid Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08650	Beta Glucan-Taurodeoxycholic Acid Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08705	Glycylsarcosine [e] ⇔ 		Extracellular ⇔ 
+MAR08707	Gums [e] ⇔ 		Extracellular ⇔ 
+MAR08708	Guar Gum-Deoxyxholic Acid Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08832	Guar Gum-Glycocholate Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08948	Leucyl-Glycine [e] ⇔ 		Extracellular ⇔ 
+MAR08949	Leucylleucine [e] ⇔ 		Extracellular ⇔ 
+MAR08951	Pectin-Deoxycholic Acid Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08952	Pectin-Glycocholate Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08954	Psyllium [e] ⇔ 		Extracellular ⇔ 
+MAR08955	Psillium-Glycocholic Acid Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08956	Psyllium-Taurocholic Acid Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08957	Psyllium-Taurodeoxycholic Acid Complex [e] ⇔ 		Extracellular ⇔ 
+MAR08960	cysteamine [e] ⇔ 		Extracellular ⇔ 
+MAR08962	FMN [e] ⇔ 		Extracellular ⇔ 
+MAR08963	hypotaurine [e] ⇔ 		Extracellular ⇔ 
+MAR08964	phosphopantetheine [e] ⇔ 		Extracellular ⇔ 
+MAR08965	pantetheine [e] ⇔ 		Extracellular ⇔ 
+MAR08966	ubiquinone [e] ⇔ 		Extracellular ⇔ 
+MAR09012	2-oxo-3-methylvalerate [e] ⇔ 		Extracellular ⇔ 
+MAR09013	4-methyl-2-oxopentanoate [e] ⇔ 		Extracellular ⇔ 
+MAR09021	5-methylthioadenosine [e] ⇔ 		Extracellular ⇔ 
+MAR09023	TAG-extraction [e] ⇔ 		Extracellular ⇔ 
+MAR09025	5-oxoproline [e] ⇔ 		Extracellular ⇔ 
+MAR09027	AICAR [e] ⇔ 		Extracellular ⇔ 
+MAR09028	anthranilate [e] ⇔ 		Extracellular ⇔ 
+MAR09029	N-carbamoyl-L-aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR09035	linoleate [e] ⇔ 		Extracellular ⇔ 
+MAR09037	(3R)-phytanic acid [e] ⇔ 		Extracellular ⇔ 
+MAR09038	histidine [e] ⇔ 		Extracellular ⇔ 
+MAR09041	lysine [e] ⇔ 		Extracellular ⇔ 
+MAR09046	valine [e] ⇔ 		Extracellular ⇔ 
+MAR09047	H2O [e] ⇔ 		Extracellular ⇔ 
+MAR09049	VLDL [e] ⇔ 		Extracellular ⇔ 
+MAR09050	HDL [e] ⇔ 		Extracellular ⇔ 
+MAR09051	LDL [e] ⇔ 		Extracellular ⇔ 
+MAR09054	HDL remnant [e] ⇔ 		Extracellular ⇔ 
+MAR09055	LDL remnant [e] ⇔ 		Extracellular ⇔ 
+MAR09061	alanine [e] ⇔ 		Extracellular ⇔ 
+MAR09062	asparagine [e] ⇔ 		Extracellular ⇔ 
+MAR09063	glutamine [e] ⇔ 		Extracellular ⇔ 
+MAR09065	cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR09066	arginine [e] ⇔ 		Extracellular ⇔ 
+MAR09067	glycine [e] ⇔ 		Extracellular ⇔ 
+MAR09069	serine [e] ⇔ 		Extracellular ⇔ 
+MAR09070	aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR09072	Pi [e] ⇔ 		Extracellular ⇔ 
+MAR09073	NH3 [e] ⇔ 		Extracellular ⇔ 
+MAR09075	urate [e] ⇔ 		Extracellular ⇔ 
+MAR09076	Fe2+ [e] ⇔ 		Extracellular ⇔ 
+MAR09077	Na+ [e] ⇔ 		Extracellular ⇔ 
+MAR09078	HCO3- [e] ⇔ 		Extracellular ⇔ 
+MAR09079	H+ [e] ⇔ 		Extracellular ⇔ 
+MAR09081	K+ [e] ⇔ 		Extracellular ⇔ 
+MAR09084	ethanolamine [e] ⇔ 		Extracellular ⇔ 
+MAR09085	glycerol [e] ⇔ 		Extracellular ⇔ 
+MAR09087	ornithine [e] ⇔ 		Extracellular ⇔ 
+MAR09088	sulfite [e] ⇔ 		Extracellular ⇔ 
+MAR09089	phospholipids extracellular pool [e] ⇔ 		Extracellular ⇔ 
+MAR09090	methylimidazoleacetic acid [e] ⇔ 		Extracellular ⇔ 
+MAR09091	4-aminobutyrate [e] ⇔ 		Extracellular ⇔ 
+MAR09093	noradrenaline [e] ⇔ 		Extracellular ⇔ 
+MAR09094	5-hydroxy-L-tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR09097	D-aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR09100	5-formyl-THF [e] ⇔ 		Extracellular ⇔ 
+MAR09101	PNP [e] ⇔ 		Extracellular ⇔ 
+MAR09108	dihydroneopterin [e] ⇔ 		Extracellular ⇔ 
+MAR09109	biotin [e] ⇔ 		Extracellular ⇔ 
+MAR09111	heparan sulfate proteoglycan [e] ⇔ 		Extracellular ⇔ 
+MAR09113	keratan sulfate I [e] ⇔ 		Extracellular ⇔ 
+MAR09114	keratan sulfate I, degradation product 1 [e] ⇔ 		Extracellular ⇔ 
+MAR09115	keratan sulfate II (core 2-linked) [e] ⇔ 		Extracellular ⇔ 
+MAR09116	keratan sulfate II (core 4-linked) [e] ⇔ 		Extracellular ⇔ 
+MAR09117	chondroitin sulfate A (GalNAc4S-GlcA) proteoglycan [e] ⇔ 		Extracellular ⇔ 
+MAR09118	chondroitin sulfate B - dermatan sulfate (IdoA2S-GalNAc4S) proteoglycan [e] ⇔ 		Extracellular ⇔ 
+MAR09120	chondroitin sulfate D (GlcNAc6S-GlcA2S) proteoglycan [e] ⇔ 		Extracellular ⇔ 
+MAR09121	chondroitin sulfate E (GalNAc4,6diS-GlcA) proteoglycan [e] ⇔ 		Extracellular ⇔ 
+MAR09122	hyaluronate [e] ⇔ 		Extracellular ⇔ 
+MAR09123	hyaluronan biosynthesis, precursor 1 [e] ⇔ 		Extracellular ⇔ 
+MAR09124	de-Fuc form of PA6 [e] ⇔ 		Extracellular ⇔ 
+MAR09125	PA6 [e] ⇔ 		Extracellular ⇔ 
+MAR09126	n2m2nmasn [e] ⇔ 		Extracellular ⇔ 
+MAR09127	sialyl-Tn antigen [e] ⇔ 		Extracellular ⇔ 
+MAR09128	disialyl-T antigen [e] ⇔ 		Extracellular ⇔ 
+MAR09130	LPL [e] ⇔ 		Extracellular ⇔ 
+MAR09131	sarcosine [e] ⇔ 		Extracellular ⇔ 
+MAR09132	acetoacetate [e] ⇔ 		Extracellular ⇔ 
+MAR09134	(R)-3-hydroxybutanoate [e] ⇔ 		Extracellular ⇔ 
+MAR09135	L-lactate [e] ⇔ 		Extracellular ⇔ 
+MAR09137	mannose [e] ⇔ 		Extracellular ⇔ 
+MAR09138	xylitol [e] ⇔ 		Extracellular ⇔ 
+MAR09139	fructose [e] ⇔ 		Extracellular ⇔ 
+MAR09141	ADP-ribose [e] ⇔ 		Extracellular ⇔ 
+MAR09145	pantothenate [e] ⇔ 		Extracellular ⇔ 
+MAR09146	folate [e] ⇔ 		Extracellular ⇔ 
+MAR09148	iodide [e] ⇔ 		Extracellular ⇔ 
+MAR09149	nitrite [e] ⇔ 		Extracellular ⇔ 
+MAR09150	chloride [e] ⇔ 		Extracellular ⇔ 
+MAR09156	dITP [e] ⇔ 		Extracellular ⇔ 
+MAR09158	ascorbate [e] ⇔ 		Extracellular ⇔ 
+MAR09160	hydrogen-cyanide [e] ⇔ 		Extracellular ⇔ 
+MAR09161	homoserine [e] ⇔ 		Extracellular ⇔ 
+MAR09163	leukotriene F4 [e] ⇔ 		Extracellular ⇔ 
+MAR09169	selenate [e] ⇔ 		Extracellular ⇔ 
+MAR09171	2-acetyl-1-alkyl-sn-glycero-3-phosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR09172	1-organyl-2-lyso-sn-glycero-3-phosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR09202	apoC-lys [e] ⇔ 		Extracellular ⇔ 
+MAR09206	10-formyl-THF-glu(5) [e] ⇔ 		Extracellular ⇔ 
+MAR09207	10-formyl-THF-glu(6) [e] ⇔ 		Extracellular ⇔ 
+MAR09208	10-formyl-THF-glu(7) [e] ⇔ 		Extracellular ⇔ 
+MAR09209	fatty acid pool [e] ⇔ 		Extracellular ⇔ 
+MAR09213	4-nitrocatechol [e] ⇔ 		Extracellular ⇔ 
+MAR09215	calcidiol [e] ⇔ 		Extracellular ⇔ 
+MAR09218	3,4-dihydroxyphenylethyleneglycol [e] ⇔ 		Extracellular ⇔ 
+MAR09220	cGMP [e] ⇔ 		Extracellular ⇔ 
+MAR09223	4-hydroxy-debrisoquine [e] ⇔ 		Extracellular ⇔ 
+MAR09226	4-hydroxy-tolbutamide [e] ⇔ 		Extracellular ⇔ 
+MAR09227	4-nitrophenyl-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09229	5-alpha-dihydrotestosterone [e] ⇔ 		Extracellular ⇔ 
+MAR09232	pentaglutamyl-folate(DHF) [e] ⇔ 		Extracellular ⇔ 
+MAR09234	5-methyl-THF [e] ⇔ 		Extracellular ⇔ 
+MAR09236	hexaglutamyl-folate(DHF) [e] ⇔ 		Extracellular ⇔ 
+MAR09237	6beta-hydroxytestosterone [e] ⇔ 		Extracellular ⇔ 
+MAR09238	hexaglutamyl-folate(THF) [e] ⇔ 		Extracellular ⇔ 
+MAR09243	acetone [e] ⇔ 		Extracellular ⇔ 
+MAR09245	type IIIAb [e] ⇔ 		Extracellular ⇔ 
+MAR09247	acetylcholine [e] ⇔ 		Extracellular ⇔ 
+MAR09248	sialyl(1,3)-sialyl(2,6)-galactosylgloboside [e] ⇔ 		Extracellular ⇔ 
+MAR09250	3,8-LD1 [e] ⇔ 		Extracellular ⇔ 
+MAR09252	VI3NeuAc-nLc6Cer [e] ⇔ 		Extracellular ⇔ 
+MAR09255	ADP [e] ⇔ 		Extracellular ⇔ 
+MAR09258	1-alkyl-2-lysoglycerol-3-phosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR09262	AMP [e] ⇔ 		Extracellular ⇔ 
+MAR09263	androsterone [e] ⇔ 		Extracellular ⇔ 
+MAR09264	androsterone-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR09265	antipyrine [e] ⇔ 		Extracellular ⇔ 
+MAR09267	(+)-alpha-pinene [e] ⇔ 		Extracellular ⇔ 
+MAR09269	aquacob(III)alamin [e] ⇔ 		Extracellular ⇔ 
+MAR09270	L-arabinose [e] ⇔ 		Extracellular ⇔ 
+MAR09271	bilirubin-bisglucuronoside [e] ⇔ 		Extracellular ⇔ 
+MAR09272	bilirubin-monoglucuronoside [e] ⇔ 		Extracellular ⇔ 
+MAR09275	cAMP [e] ⇔ 		Extracellular ⇔ 
+MAR09276	beta-carotene [e] ⇔ 		Extracellular ⇔ 
+MAR09277	(-)-trans-carveol [e] ⇔ 		Extracellular ⇔ 
+MAR09279	cys-gly [e] ⇔ 		Extracellular ⇔ 
+MAR09280	cholate [e] ⇔ 		Extracellular ⇔ 
+MAR09285	cholesterol [e] ⇔ 		Extracellular ⇔ 
+MAR09287	CMP [e] ⇔ 		Extracellular ⇔ 
+MAR09290	creatine [e] ⇔ 		Extracellular ⇔ 
+MAR09292	L-carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR09293	cortisol [e] ⇔ 		Extracellular ⇔ 
+MAR09295	cytidine [e] ⇔ 		Extracellular ⇔ 
+MAR09296	deoxycytidine [e] ⇔ 		Extracellular ⇔ 
+MAR09299	debrisoquin [e] ⇔ 		Extracellular ⇔ 
+MAR09300	deoxyguanosine [e] ⇔ 		Extracellular ⇔ 
+MAR09301	dehydroascorbic acid [e] ⇔ 		Extracellular ⇔ 
+MAR09302	dehydroepiandrosterone sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09304	digalactosylceramidesulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09305	deoxyinosine [e] ⇔ 		Extracellular ⇔ 
+MAR09306	edaravone [e] ⇔ 		Extracellular ⇔ 
+MAR09307	2,6-dimethylheptanoyl-carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR09308	dopamine-3-O-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09309	deoxyribose [e] ⇔ 		Extracellular ⇔ 
+MAR09312	ebastine [e] ⇔ 		Extracellular ⇔ 
+MAR09313	hydroxylated-ebastine [e] ⇔ 		Extracellular ⇔ 
+MAR09314	estradiol-17beta [e] ⇔ 		Extracellular ⇔ 
+MAR09315	16-glucuronide-estriol [e] ⇔ 		Extracellular ⇔ 
+MAR09316	estrone-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR09318	formate [e] ⇔ 		Extracellular ⇔ 
+MAR09319	III3Fuc-nLc6Cer [e] ⇔ 		Extracellular ⇔ 
+MAR09320	glycolipid [e] ⇔ 		Extracellular ⇔ 
+MAR09321	fucacgalfucgalacglcgalgluside heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09322	IV3NeuAc,III3Fuc-nLc4Cer [e] ⇔ 		Extracellular ⇔ 
+MAR09323	IV3Neu5Ac,III4Fuc-Lc4Cer [e] ⇔ 		Extracellular ⇔ 
+MAR09324	fucfuc132galacglcgal14acglcgalgluside heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09325	fucfucfucgalacglc13galacglcgal14acglcgalgluside heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09326	fucfucfucgalacglcgal14acglcgalgluside heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09327	lacto-N-fucopentaosyl-III-ceramide [e] ⇔ 		Extracellular ⇔ 
+MAR09328	fucgalfucgalacglcgalgluside heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09329	fucosyl-galactosylgloboside [e] ⇔ 		Extracellular ⇔ 
+MAR09330	6-deoxy-L-galactose [e] ⇔ 		Extracellular ⇔ 
+MAR09332	galfuc12gal14acglcgalgluside heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09333	galfucgalacglcgal14acglcgalgluside heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09334	galgalfucfucgalacglcgalacglcgal14acglcgalgluside heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09336	globoside [e] ⇔ 		Extracellular ⇔ 
+MAR09337	GD1beta [e] ⇔ 		Extracellular ⇔ 
+MAR09339	GD1c [e] ⇔ 		Extracellular ⇔ 
+MAR09340	GDP [e] ⇔ 		Extracellular ⇔ 
+MAR09341	betaine [e] ⇔ 		Extracellular ⇔ 
+MAR09342	glycerate [e] ⇔ 		Extracellular ⇔ 
+MAR09346	GQ1b [e] ⇔ 		Extracellular ⇔ 
+MAR09347	GQ1balpha [e] ⇔ 		Extracellular ⇔ 
+MAR09348	guanosine [e] ⇔ 		Extracellular ⇔ 
+MAR09350	GSSG [e] ⇔ 		Extracellular ⇔ 
+MAR09356	umbelliferone [e] ⇔ 		Extracellular ⇔ 
+MAR09358	hypoxanthine [e] ⇔ 		Extracellular ⇔ 
+MAR09359	IDP [e] ⇔ 		Extracellular ⇔ 
+MAR09361	inositol [e] ⇔ 		Extracellular ⇔ 
+MAR09362	inosine [e] ⇔ 		Extracellular ⇔ 
+MAR09364	leukotriene A4 [e] ⇔ 		Extracellular ⇔ 
+MAR09369	limonene [e] ⇔ 		Extracellular ⇔ 
+MAR09370	maltose [e] ⇔ 		Extracellular ⇔ 
+MAR09373	L-metanephrine [e] ⇔ 		Extracellular ⇔ 
+MAR09375	methylglyoxal [e] ⇔ 		Extracellular ⇔ 
+MAR09378	nicotinamide [e] ⇔ 		Extracellular ⇔ 
+MAR09380	hydroxy-nifedipine [e] ⇔ 		Extracellular ⇔ 
+MAR09381	NO [e] ⇔ 		Extracellular ⇔ 
+MAR09382	norepinephrine sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09385	9-O-acetylated-GT3 [e] ⇔ 		Extracellular ⇔ 
+MAR09386	hydroxide [e] ⇔ 		Extracellular ⇔ 
+MAR09387	omeprazole [e] ⇔ 		Extracellular ⇔ 
+MAR09390	perillyl alcohol [e] ⇔ 		Extracellular ⇔ 
+MAR09391	phenylacetylglutamine [e] ⇔ 		Extracellular ⇔ 
+MAR09392	phylloquinone [e] ⇔ 		Extracellular ⇔ 
+MAR09395	prostaglandin D2 [e] ⇔ 		Extracellular ⇔ 
+MAR09396	prostaglandin E1 [e] ⇔ 		Extracellular ⇔ 
+MAR09399	pyridoxamine [e] ⇔ 		Extracellular ⇔ 
+MAR09404	retinoate [e] ⇔ 		Extracellular ⇔ 
+MAR09407	D-serine [e] ⇔ 		Extracellular ⇔ 
+MAR09408	(S)-3-sulfolactate [e] ⇔ 		Extracellular ⇔ 
+MAR09410	sphinganine-1-phosphate [e] ⇔ 		Extracellular ⇔ 
+MAR09411	sphingosine-1-phosphate [e] ⇔ 		Extracellular ⇔ 
+MAR09412	serotonin [e] ⇔ 		Extracellular ⇔ 
+MAR09413	starch structure 1 [e] ⇔ 		Extracellular ⇔ 
+MAR09416	sucrose [e] ⇔ 		Extracellular ⇔ 
+MAR09417	D-tagatose [e] ⇔ 		Extracellular ⇔ 
+MAR09418	taurine [e] ⇔ 		Extracellular ⇔ 
+MAR09420	thiocyanate [e] ⇔ 		Extracellular ⇔ 
+MAR09421	THF [e] ⇔ 		Extracellular ⇔ 
+MAR09424	thyroxine [e] ⇔ 		Extracellular ⇔ 
+MAR09426	trehalose [e] ⇔ 		Extracellular ⇔ 
+MAR09427	triiodothyronine [e] ⇔ 		Extracellular ⇔ 
+MAR09430	testosterone glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR09433	thromboxane A2 [e] ⇔ 		Extracellular ⇔ 
+MAR09435	UDP [e] ⇔ 		Extracellular ⇔ 
+MAR09439	uridine [e] ⇔ 		Extracellular ⇔ 
+MAR09440	UTP [e] ⇔ 		Extracellular ⇔ 
+MAR09441	vitamin D2 [e] ⇔ 		Extracellular ⇔ 
+MAR09442	vitamin D3 [e] ⇔ 		Extracellular ⇔ 
+MAR09447	galactosylglycerol [e] ⇔ 		Extracellular ⇔ 
+MAR09449	phenylacetylglycine [e] ⇔ 		Extracellular ⇔ 
+MAR09450	XTP [e] ⇔ 		Extracellular ⇔ 
+MAR09452	estriol [e] ⇔ 		Extracellular ⇔ 
+MAR09453	etiocholanolone [e] ⇔ 		Extracellular ⇔ 
+MAR09454	D-ornithine [e] ⇔ 		Extracellular ⇔ 
+MAR09455	D-arginine [e] ⇔ 		Extracellular ⇔ 
+MAR09457	ADP-mannose [e] ⇔ 		Extracellular ⇔ 
+MAR09460	creatinine [e] ⇔ 		Extracellular ⇔ 
+MAR09461	glucose-1,6-bisphosphate [e] ⇔ 		Extracellular ⇔ 
+MAR09462	hyodeoxycholate [e] ⇔ 		Extracellular ⇔ 
+MAR09463	glycodeoxycholate [e] ⇔ 		Extracellular ⇔ 
+MAR09682	4-nitrophenyl-phosphate [e] ⇔ 		Extracellular ⇔ 
+MAR09684	agmatine [e] ⇔ 		Extracellular ⇔ 
+MAR09686	G00022 [e] ⇔ 		Extracellular ⇔ 
+MAR09687	G00032 [e] ⇔ 		Extracellular ⇔ 
+MAR09688	G00086 [e] ⇔ 		Extracellular ⇔ 
+MAR09689	N-acetyl-D-mannosamine [e] ⇔ 		Extracellular ⇔ 
+MAR09691	pyridoxal-phosphate [e] ⇔ 		Extracellular ⇔ 
+MAR09692	spermine dialdehyde [e] ⇔ 		Extracellular ⇔ 
+MAR09696	G00079 [e] ⇔ 		Extracellular ⇔ 
+MAR09699	V3(NeuAc)2-Gb5Cer [e] ⇔ 		Extracellular ⇔ 
+MAR09701	coproporphyrin I [e] ⇔ 		Extracellular ⇔ 
+MAR09704	dgpi_prot heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09705	dem2emgacpail_prot heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09706	glcnac-alpha-1,4-core 2 [e] ⇔ 		Extracellular ⇔ 
+MAR09710	core 7 [e] ⇔ 		Extracellular ⇔ 
+MAR09714	m3gacpail_prot heparan sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR09721	dolichol [e] ⇔ 		Extracellular ⇔ 
+MAR09729	glycogen [e] ⇔ 		Extracellular ⇔ 
+MAR09808	propanoate [e] ⇔ 		Extracellular ⇔ 
+MAR09809	butyrate [e] ⇔ 		Extracellular ⇔ 
+MAR09810	valeric acid [e] ⇔ 		Extracellular ⇔ 
+MAR09814	nonanoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR09816	undecylic acid [e] ⇔ 		Extracellular ⇔ 
+MAR09843	5-hydroxyindoleacetate [e] ⇔ 		Extracellular ⇔ 
+MAR09844	3-ureidopropionate [e] ⇔ 		Extracellular ⇔ 
+MAR09845	phosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR09847	dCMP [e] ⇔ 		Extracellular ⇔ 
+MAR09850	sn-glycerol-3-PC [e] ⇔ 		Extracellular ⇔ 
+MAR09851	glyceraldehyde [e] ⇔ 		Extracellular ⇔ 
+MAR09852	guanidinoacetate [e] ⇔ 		Extracellular ⇔ 
+MAR09853	homocysteine [e] ⇔ 		Extracellular ⇔ 
+MAR09855	4-hydroxy-2-quinolinecarboxylic acid [e] ⇔ 		Extracellular ⇔ 
+MAR09856	L-2-aminoadipate [e] ⇔ 		Extracellular ⇔ 
+MAR09858	PEP [e] ⇔ 		Extracellular ⇔ 
+MAR09859	quinolinate [e] ⇔ 		Extracellular ⇔ 
+MAR09861	xanthosine [e] ⇔ 		Extracellular ⇔ 
+MAR09862	3-phospho-D-glycerate [e] ⇔ 		Extracellular ⇔ 
+MAR09863	3-hydroxyanthranilate [e] ⇔ 		Extracellular ⇔ 
+MAR09865	3-hydroxy-L-kynurenine [e] ⇔ 		Extracellular ⇔ 
+MAR09866	nicotinate ribonucleotide [e] ⇔ 		Extracellular ⇔ 
+MAR09921	O-propanoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR09922	(6Z,9Z)-octadecadienoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR09924	stearoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR09925	L-palmitoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR09926	palmitoleoyl-carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR10026	chenodiol [e] ⇔ 		Extracellular ⇔ 
+MAR10027	LacCer pool [e] ⇔ 		Extracellular ⇔ 
+MAR10031	arachidonate derivatives [e] ⇔ 		Extracellular ⇔ 
+MAR10084	glycohyocholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10085	glycohyodeoxycholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10086	glycodehydrocholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10087	hyocholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10088	tauro-omega-muricholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10089	tauro-beta-muricholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10090	murideoxycholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10132	tauro-hyodeoxycholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10145	8,9-EET [e] ⇔ 		Extracellular ⇔ 
+MAR10179	12(S)-HPETE [e] ⇔ 		Extracellular ⇔ 
+MAR10184	4-hydroxyphenyllactate [e] ⇔ 		Extracellular ⇔ 
+MAR10185	3-hydroxyisobutyrate [e] ⇔ 		Extracellular ⇔ 
+MAR10186	hydracrylate [e] ⇔ 		Extracellular ⇔ 
+MAR10187	3-(3-Hydroxy-Phenyl)Propionate Hydroxy Derivative Glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR10189	3-ureidoisobutyrate [e] ⇔ 		Extracellular ⇔ 
+MAR10191	gamma-butyrobetaine [e] ⇔ 		Extracellular ⇔ 
+MAR10192	dihydrothymine [e] ⇔ 		Extracellular ⇔ 
+MAR10195	provitamin D3 [e] ⇔ 		Extracellular ⇔ 
+MAR10197	Acetyl-L-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10198	N-acetylornithine [e] ⇔ 		Extracellular ⇔ 
+MAR10200	Adipic Acid [e] ⇔ 		Extracellular ⇔ 
+MAR10206	(S)-2-aminobutanoate [e] ⇔ 		Extracellular ⇔ 
+MAR10207	N-acetylmethionine [e] ⇔ 		Extracellular ⇔ 
+MAR10208	13(S)-HPODE [e] ⇔ 		Extracellular ⇔ 
+MAR10209	5(S)-HETE [e] ⇔ 		Extracellular ⇔ 
+MAR10210	prostaglandin J2 [e] ⇔ 		Extracellular ⇔ 
+MAR10211	lipoxin A4 [e] ⇔ 		Extracellular ⇔ 
+MAR10214	5,6-EET [e] ⇔ 		Extracellular ⇔ 
+MAR10216	14,15-EET [e] ⇔ 		Extracellular ⇔ 
+MAR10217	9(10)-EpOME [e] ⇔ 		Extracellular ⇔ 
+MAR10218	12(13)-EpOME [e] ⇔ 		Extracellular ⇔ 
+MAR10219	6-oxo-prostaglandin F1alpha [e] ⇔ 		Extracellular ⇔ 
+MAR10220	5beta-cholestane-3alpha,7alpha,12alpha,24s,25-pentol [e] ⇔ 		Extracellular ⇔ 
+MAR10221	8-Dehydrocholesterol [e] ⇔ 		Extracellular ⇔ 
+MAR10224	beta-hydroxy-beta-methylbutyrate [e] ⇔ 		Extracellular ⇔ 
+MAR10225	3-O-methyldopa [e] ⇔ 		Extracellular ⇔ 
+MAR10226	6-trans-LTB4 [e] ⇔ 		Extracellular ⇔ 
+MAR10230	androsterone sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR10232	15(S)-HEPE [e] ⇔ 		Extracellular ⇔ 
+MAR10233	leukotriene B5 [e] ⇔ 		Extracellular ⇔ 
+MAR10235	cortisone [e] ⇔ 		Extracellular ⇔ 
+MAR10236	C12:0-Ethanolamide, Didecanoyl Ethanolamide [e] ⇔ 		Extracellular ⇔ 
+MAR10238	Docosahexaenoyl Ethanolamide [e] ⇔ 		Extracellular ⇔ 
+MAR10239	Docosatetraenoyl Ethanolamide (22:4, Delta 7, 10, 13, 16) [e] ⇔ 		Extracellular ⇔ 
+MAR10241	(9E)-octadecenoylcarnitine [e] ⇔ 		Extracellular ⇔ 
+MAR10242	N-formimino-L-glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10244	Heptadecanoyl Thanolamide (C17:0) [e] ⇔ 		Extracellular ⇔ 
+MAR10249	Homocitrulline [e] ⇔ 		Extracellular ⇔ 
+MAR10250	hexanoyl-CoA [e] ⇔ 		Extracellular ⇔ 
+MAR10252	20-OH-LTB4 [e] ⇔ 		Extracellular ⇔ 
+MAR10253	Linoleoyl Ethanolamide [e] ⇔ 		Extracellular ⇔ 
+MAR10254	linoleic-carnitine [e] ⇔ 		Extracellular ⇔ 
+MAR10257	1-Arachidonoyl Glycerol [e] ⇔ 		Extracellular ⇔ 
+MAR10258	1-Linoleoylglycerol [e] ⇔ 		Extracellular ⇔ 
+MAR10260	1-Palmitoylglycerol [e] ⇔ 		Extracellular ⇔ 
+MAR10265	N-(omega)-hydroxyarginine [e] ⇔ 		Extracellular ⇔ 
+MAR10267	1-Arachidonoylglycerophosphoinositol [e] ⇔ 		Extracellular ⇔ 
+MAR10268	1-Palmitoylglycerophosphoinositol [e] ⇔ 		Extracellular ⇔ 
+MAR10269	1-Stearoylglycerophosphoinositol [e] ⇔ 		Extracellular ⇔ 
+MAR10270	2-Linoleoylglycerophosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR10272	2-Palmitoylglycerophosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR10274	1-Arachidonoyl-Glycero-3-Phosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR10275	1-Docosahexaenoylglycerophosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR10276	1-Eicosadienoylglycerophosphocholine (Delta 11,14) [e] ⇔ 		Extracellular ⇔ 
+MAR10277	1-Eicosatrienoylglycerophosphocholine (Delta 11, 14, 17) [e] ⇔ 		Extracellular ⇔ 
+MAR10278	1-Heptadecanoylglycerophosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR10280	1-Myristoylglycerophosphocholine [e] ⇔ 		Extracellular ⇔ 
+MAR10281	1-Pentadecanoylglycerophosphocholine, Sn1-Lpc (15:0) [e] ⇔ 		Extracellular ⇔ 
+MAR10283	1-Octadeca-Trienoylglycerophosphocholine, Sn1-Lpc (18:3, Delta 6, 9, 12) [e] ⇔ 		Extracellular ⇔ 
+MAR10284	1-Nonadecanoylglycerophosphocholine, Sn1-Lpc (19:0) [e] ⇔ 		Extracellular ⇔ 
+MAR10287	1-Eicosatetraenoylglycerophosphocholine (Delta 8, 11, 14, 17), Sn1-Lpc (20:4) [e] ⇔ 		Extracellular ⇔ 
+MAR10288	1-Eicosapentenoylglycerophosphocholine (Delta 5, 8, 11, 14, 17), Sn1-Lpc (20:5) [e] ⇔ 		Extracellular ⇔ 
+MAR10289	1-Docosatetraenoylglycerophosphocholine (Delta 7, 10, 13, 16), Sn1-Lpc (22:4) [e] ⇔ 		Extracellular ⇔ 
+MAR10290	1-Docosapentenoylglycerophosphocholine (Delta 7, 10, 13, 16, 19), Sn1-Lpc (22:5)-W3 [e] ⇔ 		Extracellular ⇔ 
+MAR10291	1-Docosapentenoylglycerophosphocholine (Delta 4, 7, 10, 13, 16), Sn1-Lpc (22:5)-W6 [e] ⇔ 		Extracellular ⇔ 
+MAR10292	1-Docosahexenoylglycerophosphocholine (Delta 4, 7, 10, 13, 16, 19), Sn1-Lpc (22:6) [e] ⇔ 		Extracellular ⇔ 
+MAR10295	Lysopc A C28:0 [e] ⇔ 		Extracellular ⇔ 
+MAR10297	1-Oleoylglycerophosphocholine (Delta 9) [e] ⇔ 		Extracellular ⇔ 
+MAR10299	1-Palmitoleoylglycerophosphocholine (Delta 9) [e] ⇔ 		Extracellular ⇔ 
+MAR10301	L-hydroxylysine [e] ⇔ 		Extracellular ⇔ 
+MAR10303	1-Tridecanoylglycerophosphoethanolamine (C13:0 Pe) [e] ⇔ 		Extracellular ⇔ 
+MAR10306	1-Hexadecenoylglycerophosphoethanolamine (C16:1 Pe, Delta 9) [e] ⇔ 		Extracellular ⇔ 
+MAR10307	1-Heptadecanoylglycerophosphoethanolamine (C17:0 Pe) [e] ⇔ 		Extracellular ⇔ 
+MAR10308	1-Eicosatrienoylglycerophosphoethanolamine (Delta 11, 14, 17), Lpe (20:3) [e] ⇔ 		Extracellular ⇔ 
+MAR10312	1-Arachidonoyl-Sn-Glycero-3-Phosphoethanolamine [e] ⇔ 		Extracellular ⇔ 
+MAR10313	1-Dihomo-Linolenoylglycerophosphoethanolamine (20:3, Delta 8, 11, 14) [e] ⇔ 		Extracellular ⇔ 
+MAR10314	1-Linoleoylglycerophosphoethanolamine (Delta 9,12) [e] ⇔ 		Extracellular ⇔ 
+MAR10316	1-Oleoylglycerophosphoethanolamine (Delta 9) [e] ⇔ 		Extracellular ⇔ 
+MAR10318	1-Stearoylglycerophosphoethanolamine [e] ⇔ 		Extracellular ⇔ 
+MAR10320	saccharopine [e] ⇔ 		Extracellular ⇔ 
+MAR10321	Sebacicacid [e] ⇔ 		Extracellular ⇔ 
+MAR10322	Sm (D18:0/24:1), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10324	Sm (D18:1/15:0), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10325	Sm (D18:1/16:0), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10328	Sm (D18:1/18:0), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10329	Sm (D18:1/18:1), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10331	Sm (D18:1/20:1), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10332	Sm (D18:1/21:0), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10333	Sm (D18:1/22:0), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10335	Sm (D18:1/23:0), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10336	Sm (D18:0/24:0), Sphingomyelin [e] ⇔ 		Extracellular ⇔ 
+MAR10339	Suberic Acid [e] ⇔ 		Extracellular ⇔ 
+MAR10341	C14:0-Ethanolamide, Tetradecanoyl Ethanolamide [e] ⇔ 		Extracellular ⇔ 
+MAR10342	threonate [e] ⇔ 		Extracellular ⇔ 
+MAR10345	tetradecenoylcarnitine(5) [e] ⇔ 		Extracellular ⇔ 
+MAR10347	urocanate [e] ⇔ 		Extracellular ⇔ 
+MAR10348	10-HETE [e] ⇔ 		Extracellular ⇔ 
+MAR10353	1-Timnodnoyl-Cholesterol, Cholesterol-Ester (20:5, Delta 5,8,11,14,17) [e] ⇔ 		Extracellular ⇔ 
+MAR10354	Cholesteryl Docosahexanoate, Cholesterol-Ester (22:6, Delta 4,7,10,13,16,19) [e] ⇔ 		Extracellular ⇔ 
+MAR10415	Acetyl Isoleucine (Chemspider Id: 9964364) [e] ⇔ 		Extracellular ⇔ 
+MAR10422	Acetylhomoserine [e] ⇔ 		Extracellular ⇔ 
+MAR10426	3-(3-Hydroxy-Phenyl)Propionate [e] ⇔ 		Extracellular ⇔ 
+MAR10427	3-methoxytyramine [e] ⇔ 		Extracellular ⇔ 
+MAR10428	5-aminolevulinate [e] ⇔ 		Extracellular ⇔ 
+MAR10429	D-Arabitol [e] ⇔ 		Extracellular ⇔ 
+MAR10430	N-acetyl-L-glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10431	allantoin [e] ⇔ 		Extracellular ⇔ 
+MAR10432	cis-gondoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR10436	glycolate [e] ⇔ 		Extracellular ⇔ 
+MAR10437	L-cysteate [e] ⇔ 		Extracellular ⇔ 
+MAR10440	Phenyllactate [e] ⇔ 		Extracellular ⇔ 
+MAR10441	3-phosphoserine [e] ⇔ 		Extracellular ⇔ 
+MAR10472	3-Hydroxycinnamic Acid [e] ⇔ 		Extracellular ⇔ 
+MAR10473	3-Hydroxyphenylpropionic Acid (3-Hppa) [e] ⇔ 		Extracellular ⇔ 
+MAR10474	hippurate [e] ⇔ 		Extracellular ⇔ 
+MAR10475	benzoate [e] ⇔ 		Extracellular ⇔ 
+MAR10476	P-Cresol [e] ⇔ 		Extracellular ⇔ 
+MAR10492	retinal [e] ⇔ 		Extracellular ⇔ 
+MAR10493	maltotetraose [e] ⇔ 		Extracellular ⇔ 
+MAR10494	L-Prolinylglycine [e] ⇔ 		Extracellular ⇔ 
+MAR10496	tetrahydrobiopterin [e] ⇔ 		Extracellular ⇔ 
+MAR10497	Alanyl-Arginyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10499	Alanyl-Asparaginyl-Leucine [e] ⇔ 		Extracellular ⇔ 
+MAR10503	Arginyl-Alanyl-Alanine [e] ⇔ 		Extracellular ⇔ 
+MAR10504	Arginyl-Alanine-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10505	Arginyl-Alanyl-Threonine [e] ⇔ 		Extracellular ⇔ 
+MAR10507	Arginyl-Arginyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10508	Arginyl-Arginyl-Metheonine [e] ⇔ 		Extracellular ⇔ 
+MAR10509	Arginyl-Cystinyl-Glycine [e] ⇔ 		Extracellular ⇔ 
+MAR10513	Arginyl-Glycyl-Glycine [e] ⇔ 		Extracellular ⇔ 
+MAR10514	Arginyl-Histidyl-Threonine [e] ⇔ 		Extracellular ⇔ 
+MAR10517	Arginyl-Phenylalanine-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10518	Arginyl-Prolyl-Methionine [e] ⇔ 		Extracellular ⇔ 
+MAR10520	Arginyl-Seryl-Serine [e] ⇔ 		Extracellular ⇔ 
+MAR10521	Arginyl-Tyrosyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10522	Arginyl-Valyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10524	Asparaginyl-Asparaginyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10526	Asparaginyl-Methionyl-Proline [e] ⇔ 		Extracellular ⇔ 
+MAR10528	Asparaginyl-Phenylalanyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10530	Asparaginyl-Tyrosyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10531	Asparaginyl-Tyrosyl-Threonine [e] ⇔ 		Extracellular ⇔ 
+MAR10532	Asparaginyl-Alanyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10533	Aspartyl-Asparaginyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10534	Aspartyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10535	Aspartyl-Glutamyl-Proline [e] ⇔ 		Extracellular ⇔ 
+MAR10537	Aspartyl-Histidyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10539	Aspartyl-Lysyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10541	Aspartyl-Methionyl-Aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR10542	Aspartyl-Prolyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10543	Aspartyl-Valyl-Asparagine [e] ⇔ 		Extracellular ⇔ 
+MAR10544	Cystyl-Asparaginyl-Methionine [e] ⇔ 		Extracellular ⇔ 
+MAR10546	Cystyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10548	Cystyl-Glutamyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10549	Cystyl-Glutamyl-Tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR10552	Cystyl-Tyrosyl-Asparagine [e] ⇔ 		Extracellular ⇔ 
+MAR10553	Glutaminyl-Asparaginyl-Glutamine [e] ⇔ 		Extracellular ⇔ 
+MAR10554	Glutaminyl-Histidyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10555	Glutaminyl-Histidyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10556	Glutaminyl-Lysyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10557	Glutaminyl-Lysyl-Tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR10558	Glutaminyl-Prolyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10559	Glutaminyl-Tryptophanyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10564	Glutamyl-Isoleucyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10565	Glutamyl-Leucine [e] ⇔ 		Extracellular ⇔ 
+MAR10566	Glutamyl-Methionine [e] ⇔ 		Extracellular ⇔ 
+MAR10567	Glutamyl-Methioninyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10571	Glycyl-Histidyl-Asparagine [e] ⇔ 		Extracellular ⇔ 
+MAR10572	Glycyl-Histidyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10573	Glycyl-Lysyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10574	Glycyl-Lysyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10575	Glycyl-Tyrosyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10576	Glycyl-Valyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10581	Histidyl-Glutaminyl-Alanine [e] ⇔ 		Extracellular ⇔ 
+MAR10583	Histidyl-Glutamyl-Glutamine [e] ⇔ 		Extracellular ⇔ 
+MAR10585	Histidyl-Histidyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10587	Histidyl-Lysyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10590	Histidyl-Lysyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10593	Histidyl-Phenylalanyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10595	Histidyl-Tryptophanyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10597	Isoleucyl-Asparaginyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10598	Isolecyl-Aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR10599	Isolecyl-Glutaminyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10600	Isolecyl-Glycyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10601	Isolecyl-Prolyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10602	Isolecyl-Seryl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10603	Isolecyl-Tryptophanyl-Tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR10604	Leucyl-Alanyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10605	Leucyl-Asparaginyl-Aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR10607	Leucyl-Leucyl-Tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR10608	Leucyl-Proline [e] ⇔ 		Extracellular ⇔ 
+MAR10610	Leucyl-Seryl-Tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR10611	Leucyl-Tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR10612	Leucyl-Tryptophanyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10613	Leucyl-Tyrosyl-Tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR10614	Leucyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10616	Lysyl-Cysteinyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10618	Lysyl-Glutamyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10619	Lysyl-Lysyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10621	Lysyl-Tryptophanyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10622	Lysyl-Tyrosyl-Isoleucine [e] ⇔ 		Extracellular ⇔ 
+MAR10623	Lysyl-Valyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10626	Methionyl-Asparaginyl-Tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR10628	Methionyl-Glycyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10629	Methionyl-Histidyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10630	Methionyl-Methionyl-Isoleucine [e] ⇔ 		Extracellular ⇔ 
+MAR10632	Methionyl-Tryptophanyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10633	Phenylalanyl-Asparaginyl-Methionine [e] ⇔ 		Extracellular ⇔ 
+MAR10634	Phenylalanyl-Aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR10636	Phenylalanyl-Leucine [e] ⇔ 		Extracellular ⇔ 
+MAR10638	Phenylalanyl-Leucyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10639	Phenylalanyl-Lysyl-Alanine [e] ⇔ 		Extracellular ⇔ 
+MAR10640	Phenylalanyl-Lysyl-Proline [e] ⇔ 		Extracellular ⇔ 
+MAR10642	Phenylalanyl-Phenylalaninyl-Asparagine [e] ⇔ 		Extracellular ⇔ 
+MAR10643	Phenylalanyl-Phenylalaninyl-Threonine [e] ⇔ 		Extracellular ⇔ 
+MAR10644	Phenylalanyl-Prolyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10645	Phenylalanyl-Seryl-Tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR10650	Phenylalanyl-Tyrosinyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10652	Prolyl-Arginyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10653	Prolyl-Asparaginyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10654	Prolyl-Cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR10657	Prolyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10659	Prolyl-Leucyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10661	Prolyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10664	Prolyl-Tryptophanyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10665	Prolyl-Tryptophanyl-Threonine [e] ⇔ 		Extracellular ⇔ 
+MAR10666	Prolyl-Valyl-Glutamine [e] ⇔ 		Extracellular ⇔ 
+MAR10668	Seryl-Arginyl-Tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR10672	Seryl-Phenylalanyl-Lysine [e] ⇔ 		Extracellular ⇔ 
+MAR10675	Threonyl-Asparaginyl-Tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR10678	Threonyl-Histidinyl-Histidine [e] ⇔ 		Extracellular ⇔ 
+MAR10679	Threonyl-Isoleucyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10680	Threonyl-Methionyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10682	Threonyl-Seryl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10683	Threonyl-Threonyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10684	Threonyl-Tyrosyl-Methionine [e] ⇔ 		Extracellular ⇔ 
+MAR10685	Tryptophanyl-Alanyl-Proline [e] ⇔ 		Extracellular ⇔ 
+MAR10686	Tryptophanyl-Arginyl-Alanine [e] ⇔ 		Extracellular ⇔ 
+MAR10687	Tryptophanyl-Aspartyl-Aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR10688	Tryptophanyl-Glutaminyl-Glutamine [e] ⇔ 		Extracellular ⇔ 
+MAR10689	Tryptophanyl-Glutamyl-Glycine [e] ⇔ 		Extracellular ⇔ 
+MAR10692	Tryptophanyl-Glutamyl-Tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR10694	Tryptophanyl-Glycyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10695	Tryptophanyl-Glycyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10696	Tryptophanyl-Histidyl-Methionine [e] ⇔ 		Extracellular ⇔ 
+MAR10698	Tryptophanyl-Isoleucyl-Tryptophan [e] ⇔ 		Extracellular ⇔ 
+MAR10699	Tryptophanyl-Leucyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10701	Tryptophanyl-Methionyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10702	Tryptophanyl-Methionyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10703	Tryptophanyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10706	Tryptophanyl-Prolyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10707	Tryptophanyl-Seryl-Tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR10708	Tryptophanyl-Threonyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10715	Tyrosyl-Alaninyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10716	Tyrosyl-Arginyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10717	Tyrosyl-Arginyl-Serine [e] ⇔ 		Extracellular ⇔ 
+MAR10718	Tyrosyl-Aspartyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10719	Tyrosyl-Cysteinyl-Glycine [e] ⇔ 		Extracellular ⇔ 
+MAR10721	Tyrosyl-Glutamate [e] ⇔ 		Extracellular ⇔ 
+MAR10722	Tyrosyl-Leucyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10725	Tyrosyl-Tryptophanyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10726	Tyrosyl-Tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR10727	Tyrosyl-Valyl-Methionine [e] ⇔ 		Extracellular ⇔ 
+MAR10728	Valyl-Arginyl-Glycine [e] ⇔ 		Extracellular ⇔ 
+MAR10729	Valyl-Histidyl-Asparagine [e] ⇔ 		Extracellular ⇔ 
+MAR10730	Valyl-Leucyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10731	Valyl-Lysyl-Tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR10732	Valyl-Phenylalanyl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10734	Valyl-Seryl-Arginine [e] ⇔ 		Extracellular ⇔ 
+MAR10735	Valyl-Tryptophanyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR10736	Valyl-Tryptophanyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10737	Valyl-Valine [e] ⇔ 		Extracellular ⇔ 
+MAR10738	Tryptophanyl-Glycyl-Aspartate [e] ⇔ 		Extracellular ⇔ 
+MAR11281	SM pool [e] ⇔ 		Extracellular ⇔ 
+MAR11336	core 4 [e] ⇔ 		Extracellular ⇔ 
+MAR11337	F1alpha [e] ⇔ 		Extracellular ⇔ 
+MAR11339	glcnac-alpha-1,4-core 1 [e] ⇔ 		Extracellular ⇔ 
+MAR11342	Menaquinone-7 [e] ⇔ 		Extracellular ⇔ 
+MAR11343	Menaquinone-9 [e] ⇔ 		Extracellular ⇔ 
+MAR11344	de-Fuc form of PA6 (wo peptide linkage) [e] ⇔ 		Extracellular ⇔ 
+MAR11348	N-acetylneuraminate [e] ⇔ 		Extracellular ⇔ 
+MAR11350	cis-aconitate [e] ⇔ 		Extracellular ⇔ 
+MAR11351	azelaic acid [e] ⇔ 		Extracellular ⇔ 
+MAR11353	O-methylhippurate [e] ⇔ 		Extracellular ⇔ 
+MAR11376	3alpha,7alpha-dihydroxy-5beta-cholestanate [e] ⇔ 		Extracellular ⇔ 
+MAR11385	7alpha-hydroxycholest-4-en-3-one [e] ⇔ 		Extracellular ⇔ 
+MAR11387	7alpha,12alpha-dihydroxycholest-4-en-3-one [e] ⇔ 		Extracellular ⇔ 
+MAR11390	7-Ketolithocholate [e] ⇔ 		Extracellular ⇔ 
+MAR11393	D-gluconic acid [e] ⇔ 		Extracellular ⇔ 
+MAR11401	Glycylleucine [e] ⇔ 		Extracellular ⇔ 
+MAR11402	Glycyl-Phenylalanine [e] ⇔ 		Extracellular ⇔ 
+MAR11403	Glycylproline [e] ⇔ 		Extracellular ⇔ 
+MAR11404	malate [e] ⇔ 		Extracellular ⇔ 
+MAR11405	PPi [e] ⇔ 		Extracellular ⇔ 
+MAR11423	D-glucarate [e] ⇔ 		Extracellular ⇔ 
+MAR11425	maltohexaose [e] ⇔ 		Extracellular ⇔ 
+MAR11426	putrescine [e] ⇔ 		Extracellular ⇔ 
+MAR11428	xanthine [e] ⇔ 		Extracellular ⇔ 
+MAR11431	4-hydroxybenzoate [e] ⇔ 		Extracellular ⇔ 
+MAR11434	Menaquinone-8 [e] ⇔ 		Extracellular ⇔ 
+MAR11436	Indole [e] ⇔ 		Extracellular ⇔ 
+MAR11438	phenylpyruvate [e] ⇔ 		Extracellular ⇔ 
+MAR11439	tyramine [e] ⇔ 		Extracellular ⇔ 
+MAR11440	2-hydroxyphenylacetate [e] ⇔ 		Extracellular ⇔ 
+MAR11446	vanillylmandelate [e] ⇔ 		Extracellular ⇔ 
+MAR11454	3-methylcrotonoylglycine [e] ⇔ 		Extracellular ⇔ 
+MAR11457	isovalerylglycine [e] ⇔ 		Extracellular ⇔ 
+MAR11466	Succinylacetone [e] ⇔ 		Extracellular ⇔ 
+MAR11474	Vanil-Lactate [e] ⇔ 		Extracellular ⇔ 
+MAR11475	N-Acetylvanilalanine [e] ⇔ 		Extracellular ⇔ 
+MAR11478	2-Hydroxy-3-Methyl-Valerate [e] ⇔ 		Extracellular ⇔ 
+MAR11494	3-Hydroxy-3-Methyl-Glutarate [e] ⇔ 		Extracellular ⇔ 
+MAR11501	3-Methyl-Glutarate [e] ⇔ 		Extracellular ⇔ 
+MAR11508	Mevalonate-Lactone [e] ⇔ 		Extracellular ⇔ 
+MAR11524	Glutaconate [e] ⇔ 		Extracellular ⇔ 
+MAR11533	3-Hydroxy-Adipate [e] ⇔ 		Extracellular ⇔ 
+MAR11543	3-Hydoxy-Suberic Acid [e] ⇔ 		Extracellular ⇔ 
+MAR11547	5-Hydroxyhexanoic Acid [e] ⇔ 		Extracellular ⇔ 
+MAR11550	7-Hydroxy-Octanoate [e] ⇔ 		Extracellular ⇔ 
+MAR11557	Hexanoyl-Glycine [e] ⇔ 		Extracellular ⇔ 
+MAR11561	Methyl-Succinate [e] ⇔ 		Extracellular ⇔ 
+MAR11564	Suberyl-Glycine [e] ⇔ 		Extracellular ⇔ 
+MAR11730	2-Hydroxy-Isocaproate [e] ⇔ 		Extracellular ⇔ 
+MAR11732	2-Hydroxy-Glutarate [e] ⇔ 		Extracellular ⇔ 
+MAR11748	Trans-Delta-2-Heptadecanoic Acid [e] ⇔ 		Extracellular ⇔ 
+MAR11751	Trans,Cis,Cis-2,11,14-Eicosatrienoic Acid [e] ⇔ 		Extracellular ⇔ 
+MAR11755	5,8,11,14,17-Eicosapentenoic Acid [e] ⇔ 		Extracellular ⇔ 
+MAR11818	isobutyrylglycine [e] ⇔ 		Extracellular ⇔ 
+MAR11821	N-acetyl-L-cysteine [e] ⇔ 		Extracellular ⇔ 
+MAR11830	15(R)-HEPE [e] ⇔ 		Extracellular ⇔ 
+MAR11836	12-hydroxy-arachidonate [e] ⇔ 		Extracellular ⇔ 
+MAR11839	18-hydroxy-arachidonate [e] ⇔ 		Extracellular ⇔ 
+MAR11842	squalene [e] ⇔ 		Extracellular ⇔ 
+MAR11847	5-guanidino-2-oxopentanoate [e] ⇔ 		Extracellular ⇔ 
+MAR11850	dehydroepiandrosterone [e] ⇔ 		Extracellular ⇔ 
+MAR11852	16alpha-hydroxydehydroepiandrosterone [e] ⇔ 		Extracellular ⇔ 
+MAR11861	2-hydroxyestradiol-17beta [e] ⇔ 		Extracellular ⇔ 
+MAR11862	2-methoxyestrone [e] ⇔ 		Extracellular ⇔ 
+MAR11863	2-methoxyestradiol-17beta [e] ⇔ 		Extracellular ⇔ 
+MAR11865	11-deoxycortisol [e] ⇔ 		Extracellular ⇔ 
+MAR11866	11-deoxycorticosterone [e] ⇔ 		Extracellular ⇔ 
+MAR11867	pregnenolone [e] ⇔ 		Extracellular ⇔ 
+MAR11868	allopregnanolone [e] ⇔ 		Extracellular ⇔ 
+MAR11869	17alpha-hydroxyprogesterone [e] ⇔ 		Extracellular ⇔ 
+MAR11870	17alpha-hydroxypregnenolone [e] ⇔ 		Extracellular ⇔ 
+MAR11871	5alpha-pregnane-3,20-dione [e] ⇔ 		Extracellular ⇔ 
+MAR11875	pregnenolone sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR11876	17alpha-hydroxypregnenolone sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR11879	24-hydroxycholesterol [e] ⇔ 		Extracellular ⇔ 
+MAR11887	desmosterol [e] ⇔ 		Extracellular ⇔ 
+MAR11891	3-iodo-L-tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR11893	3,5-diiodo-L-tyrosine [e] ⇔ 		Extracellular ⇔ 
+MAR11895	13-cis-retinoate [e] ⇔ 		Extracellular ⇔ 
+MAR11902	3,4-dihydroxymandelate [e] ⇔ 		Extracellular ⇔ 
+MAR11904	formyl-N-acetyl-5-methoxykynurenamine [e] ⇔ 		Extracellular ⇔ 
+MAR11907	(18R)-HEPE [e] ⇔ 		Extracellular ⇔ 
+MAR11908	5(S)-HEPE [e] ⇔ 		Extracellular ⇔ 
+MAR11910	15-deoxy-prostaglandin J2 [e] ⇔ 		Extracellular ⇔ 
+MAR11912	4-hydroxy-2-nonenal [e] ⇔ 		Extracellular ⇔ 
+MAR11914	homocysteine-thiolactone [e] ⇔ 		Extracellular ⇔ 
+MAR11917	N8-acetylspermidine [e] ⇔ 		Extracellular ⇔ 
+MAR11918	5-methoxytryptophol [e] ⇔ 		Extracellular ⇔ 
+MAR11922	6-hydroxymelatonin [e] ⇔ 		Extracellular ⇔ 
+MAR11923	tryptamine [e] ⇔ 		Extracellular ⇔ 
+MAR11926	N-methylsalsolinol [e] ⇔ 		Extracellular ⇔ 
+MAR11929	uroporphyrin I [e] ⇔ 		Extracellular ⇔ 
+MAR11930	N-methylhistamine [e] ⇔ 		Extracellular ⇔ 
+MAR11932	porphobilinogen [e] ⇔ 		Extracellular ⇔ 
+MAR11933	1,3-diaminopropane [e] ⇔ 		Extracellular ⇔ 
+MAR11938	S-adenosylmethioninamine [e] ⇔ 		Extracellular ⇔ 
+MAR11945	malonic-dialdehyde [e] ⇔ 		Extracellular ⇔ 
+MAR11947	sphingosine [e] ⇔ 		Extracellular ⇔ 
+MAR11949	hexadecenoylcarnitine(9) [e] ⇔ 		Extracellular ⇔ 
+MAR11951	imidazole-4-acetate [e] ⇔ 		Extracellular ⇔ 
+MAR11952	5-hydroxytryptophol [e] ⇔ 		Extracellular ⇔ 
+MAR11953	5,10-methylene-THF [e] ⇔ 		Extracellular ⇔ 
+MAR11954	protoporphyrin [e] ⇔ 		Extracellular ⇔ 
+MAR11956	aminoacetone [e] ⇔ 		Extracellular ⇔ 
+MAR11959	sphinganine [e] ⇔ 		Extracellular ⇔ 
+MAR11961	selenomethionine [e] ⇔ 		Extracellular ⇔ 
+MAR11962	N1-acetylspermidine [e] ⇔ 		Extracellular ⇔ 
+MAR11967	(2S)-pristanic acid [e] ⇔ 		Extracellular ⇔ 
+MAR11971	9,10-hydroxyoctadec-12(Z)-enoate [e] ⇔ 		Extracellular ⇔ 
+MAR11974	fructose-1,6-bisphosphate [e] ⇔ 		Extracellular ⇔ 
+MAR11975	cocaine [e] ⇔ 		Extracellular ⇔ 
+MAR11978	5-amino-2-oxopentanoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR11982	Very Low Density Lipoprotein [e] ⇔ 		Extracellular ⇔ 
+MAR11983	Intermediate Density Lipoprotein [e] ⇔ 		Extracellular ⇔ 
+MAR11984	Low Density Lipoprotein [e] ⇔ 		Extracellular ⇔ 
+MAR11985	High Density Lipoprotein [e] ⇔ 		Extracellular ⇔ 
+MAR11987	apoB100 [e] ⇔ 		Extracellular ⇔ 
+MAR11990	apoC1 [e] ⇔ 		Extracellular ⇔ 
+MAR11993	apoC2 [e] ⇔ 		Extracellular ⇔ 
+MAR11996	apoC3 [e] ⇔ 		Extracellular ⇔ 
+MAR12007	Dopamine 4-O-Sulphate [e] ⇔ 		Extracellular ⇔ 
+MAR12026	4-S-Glutathionyl-5,6-Dihydroxyindoline [e] ⇔ 		Extracellular ⇔ 
+MAR12028	5-S-Cysteinyldopamine [e] ⇔ 		Extracellular ⇔ 
+MAR12030	5-S-glutathionyl-dopamine [e] ⇔ 		Extracellular ⇔ 
+MAR12032	6,7-dihydroxy-1,2,3,4-tetrahydroisoquinoline [e] ⇔ 		Extracellular ⇔ 
+MAR12042	GD3 [e] ⇔ 		Extracellular ⇔ 
+MAR12104	CMP-N-acetylneuraminate [e] ⇔ 		Extracellular ⇔ 
+MAR12105	GD2 [e] ⇔ 		Extracellular ⇔ 
+MAR12106	GD1a [e] ⇔ 		Extracellular ⇔ 
+MAR12114	3,4-Dihydroxyphenylethanol [e] ⇔ 		Extracellular ⇔ 
+MAR12127	PI pool [e] ⇔ 		Extracellular ⇔ 
+MAR12128	12(S)-HHT [e] ⇔ 		Extracellular ⇔ 
+MAR12129	5-S-glutathionyl-L-dopa [e] ⇔ 		Extracellular ⇔ 
+MAR12130	5-S-Cysteinylglycine Dopa [e] ⇔ 		Extracellular ⇔ 
+MAR12132	Galactosyl Glucosyl Ceramide [e] ⇔ 		Extracellular ⇔ 
+MAR12136	Ganglioside Gm1 [e] ⇔ 		Extracellular ⇔ 
+MAR12137	GM1b [e] ⇔ 		Extracellular ⇔ 
+MAR12141	NADH [e] ⇔ 		Extracellular ⇔ 
+MAR12198	12-Dehydrocholic acid; 12-Oxodeoxycholic acid; 12oxo-3alpha,7alpha-Dihydroxy-5beta-cholan-24-oic acid [e] ⇔ 		Extracellular ⇔ 
+MAR12201	3-dehydro-Deoxycholate [e] ⇔ 		Extracellular ⇔ 
+MAR12203	7-Dehydrochenodeoxycholic acid; 7oxo-3alpha-hydroxy-5beta-cholan-24-oic acid [e] ⇔ 		Extracellular ⇔ 
+MAR12204	7-Dehydrocholic acid; 7-Oxodeoxycholic acid; 7oxo-3alpha,12alpha-Dihydroxy-5beta-cholan-24-oic acid [e] ⇔ 		Extracellular ⇔ 
+MAR12205	Cholic acid-24glucuronide, CA-24G [e] ⇔ 		Extracellular ⇔ 
+MAR12206	Cholic acid 3-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR12207	Chenodeoxycholic acid-24glucuronide, CDCA-24G [e] ⇔ 		Extracellular ⇔ 
+MAR12208	Chenodeoxycholic acid-3glucuronide, CDCA-3G [e] ⇔ 		Extracellular ⇔ 
+MAR12211	Deoxycholic acid-3glucuronide, CDA-3G [e] ⇔ 		Extracellular ⇔ 
+MAR12212	Deoxycholic acid 3-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR12213	Glycocholic acid 3-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR12214	Glycochenodeoxycholic acid 3-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR12218	Hyocholic acid-6glucuronide, HCA-6G [e] ⇔ 		Extracellular ⇔ 
+MAR12219	Hyodeoxycholic acid-24glucuronide, HDCA-24G [e] ⇔ 		Extracellular ⇔ 
+MAR12220	Hyodeoxycholic acid-6glucuronide, HDCA-6G [e] ⇔ 		Extracellular ⇔ 
+MAR12221	Hyocholic acid; gamma-Muricholate [e] ⇔ 		Extracellular ⇔ 
+MAR12222	Isochenodeoxycholic acid; 3beta,7alpha-Dihydroxy-5beta-cholanic acid [e] ⇔ 		Extracellular ⇔ 
+MAR12223	Isochenodeoxycholic acid; 3beta,7alpha,12alpha-Trihydroxy-5beta-cholanic acid [e] ⇔ 		Extracellular ⇔ 
+MAR12224	Lithocholic acid-24glucuronide, CDCA-24G [e] ⇔ 		Extracellular ⇔ 
+MAR12225	Lithocholic acid-3glucuronide, CDCA-3G [e] ⇔ 		Extracellular ⇔ 
+MAR12226	Lithocholic acid 3-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR12227	Taurocholic acid 3-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR12229	Taurodeoxycholic acid 3-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR12230	Taurohyocholic acid; N-(3alpha,6alpha,7alpha-Trihydroxy-5beta-cholan-24-oyl)taurine [e] ⇔ 		Extracellular ⇔ 
+MAR12231	Tauroursodeoxycholic acid 3-sulfate [e] ⇔ 		Extracellular ⇔ 
+MAR12232	Ursocholic acid; 3alpha,7beta,12alpha-Trihydroxy-5beta-cholan-24-oic acid; 3alpha,7beta,12alpha-Trihydroxy-5beta-cholanic acid; 7beta-Hydroxyisocholic acid; 7-Epicholic acid [e] ⇔ 		Extracellular ⇔ 
+MAR12575	12-HT or M-VI, 12-hydroxy tacrolimus [e] ⇔ 		Extracellular ⇔ 
+MAR12580	15,31-O-Didesmethyl-tacrolimus [e] ⇔ 		Extracellular ⇔ 
+MAR12581	15-DMT or M-III, 15-O-desmethyl tacrolimus [e] ⇔ 		Extracellular ⇔ 
+MAR12583	1-hydroxy S-ibuprofen-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12586	2-hydroxy-atorvastatin-acid / ortho-hydroxy-atorvastatin acid [e] ⇔ 		Extracellular ⇔ 
+MAR12587	2-hydroxy-atorvastatin-acyl-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12588	2-hydroxy-atorvastatin-lactone / ortho-hydroxy-atorvastatin lactone [e] ⇔ 		Extracellular ⇔ 
+MAR12589	2-hydroxy-atorvastatin-lactone-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12590	2-hydroxy-R-ibuprofen [e] ⇔ 		Extracellular ⇔ 
+MAR12591	2-hydroxy-S-ibuprofen [e] ⇔ 		Extracellular ⇔ 
+MAR12592	2-hydroxy S-ibuprofen-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12593	31-DMT or M-II, 31-O-desmethyl tacrolimus [e] ⇔ 		Extracellular ⇔ 
+MAR12594	3'-alpha,5'beta-dihydroxy-pravastatin / 3'-alpha5'beta6'beta-trihydroxy pravastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12595	3',5'-dihydrodiol-simvastatin-lactone form [e] ⇔ 		Extracellular ⇔ 
+MAR12597	3-hydroxy S-ibuprofen [e] ⇔ 		Extracellular ⇔ 
+MAR12599	3''-hydroxy-lovastatin acid form [e] ⇔ 		Extracellular ⇔ 
+MAR12600	3'-S-hydroxy-pravastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12602	3'-hydroxy-simvastatin-acid form [e] ⇔ 		Extracellular ⇔ 
+MAR12603	3-alpha-iso-pravastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12608	4-OH-midazolam-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12609	4-OH-midazolam [e] ⇔ 		Extracellular ⇔ 
+MAR12613	5-hydroxy-fluvastatin-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12614	6-alpha-OH-gliclazide [e] ⇔ 		Extracellular ⇔ 
+MAR12615	6-beta-OH-gliclazide [e] ⇔ 		Extracellular ⇔ 
+MAR12616	6-beta-OH-gliclazide-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12617	6'-beta-carboxy-simvastatin-acid form [e] ⇔ 		Extracellular ⇔ 
+MAR12618	6-epipravastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12619	6'-beta-hydroxy-lovastatin lactone form [e] ⇔ 		Extracellular ⇔ 
+MAR12620	6'-beta-hydroxy-methyl-simvastatin-acid form [e] ⇔ 		Extracellular ⇔ 
+MAR12621	6'-beta-hydroxy simvastatin acid [e] ⇔ 		Extracellular ⇔ 
+MAR12623	6'-exomethylene-lovastatin lactone form [e] ⇔ 		Extracellular ⇔ 
+MAR12624	6-hydroxy-fluvastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12626	7-alpha-OH-gliclazide [e] ⇔ 		Extracellular ⇔ 
+MAR12627	7-beta-OH-gliclazide [e] ⇔ 		Extracellular ⇔ 
+MAR12628	7-beta-OH-gliclazide-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12632	acetaminophen-glutathione-conjugate [e] ⇔ 		Extracellular ⇔ 
+MAR12634	AM19 (cyclosporine) [e] ⇔ 		Extracellular ⇔ 
+MAR12637	AM1A (cyclosporine) [e] ⇔ 		Extracellular ⇔ 
+MAR12642	AM1c-glucuronide (cyclosporine) [e] ⇔ 		Extracellular ⇔ 
+MAR12644	AM4N9 (cyclosporine) [e] ⇔ 		Extracellular ⇔ 
+MAR12645	AM4N (cyclosporine) [e] ⇔ 		Extracellular ⇔ 
+MAR12648	atorvastatin-lactone [e] ⇔ 		Extracellular ⇔ 
+MAR12654	cerivastatin-M1 [e] ⇔ 		Extracellular ⇔ 
+MAR12656	cerivastatin-M24 [e] ⇔ 		Extracellular ⇔ 
+MAR12657	cyclosporine [e] ⇔ 		Extracellular ⇔ 
+MAR12659	cysteine-conjugate-acetaminophen [e] ⇔ 		Extracellular ⇔ 
+MAR12661	N-desisopropyl-fluvastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12662	dehydro-gliclazide [e] ⇔ 		Extracellular ⇔ 
+MAR12665	fluvastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12666	des-isopropyl-dihydro-fluvastatin-tetranor [e] ⇔ 		Extracellular ⇔ 
+MAR12669	Gliclazide [e] ⇔ 		Extracellular ⇔ 
+MAR12670	glucuronide-thiomethyl-acetaminophen conjugate [e] ⇔ 		Extracellular ⇔ 
+MAR12671	ibuprofen-R [e] ⇔ 		Extracellular ⇔ 
+MAR12673	ibuprofen acyl glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12675	Losartan-E3174/ losartan-M6 [e] ⇔ 		Extracellular ⇔ 
+MAR12676	Losartan [e] ⇔ 		Extracellular ⇔ 
+MAR12677	Losartan-N1-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12678	Losartan-M1 [e] ⇔ 		Extracellular ⇔ 
+MAR12679	Losartan-M2 [e] ⇔ 		Extracellular ⇔ 
+MAR12680	Losartan-M4 (glucuronide derivative) [e] ⇔ 		Extracellular ⇔ 
+MAR12681	Losartan-M5 [e] ⇔ 		Extracellular ⇔ 
+MAR12684	Midazolam [e] ⇔ 		Extracellular ⇔ 
+MAR12685	Midazolam-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12687	Methyl-hydroxy-gliclazide [e] ⇔ 		Extracellular ⇔ 
+MAR12689	acid metabolite of nifedipine [e] ⇔ 		Extracellular ⇔ 
+MAR12690	lactone form of nifedipine [e] ⇔ 		Extracellular ⇔ 
+MAR12691	Nitropyridine metabolite of nifedipine [e] ⇔ 		Extracellular ⇔ 
+MAR12694	oxypurinol-1-riboside [e] ⇔ 		Extracellular ⇔ 
+MAR12696	des-isoproylpropionic-acid-fluvastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12699	pitavastatin-M3 [e] ⇔ 		Extracellular ⇔ 
+MAR12700	pravastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12702	rosuvastatin [e] ⇔ 		Extracellular ⇔ 
+MAR12703	rosuvastatin-5S-lactone [e] ⇔ 		Extracellular ⇔ 
+MAR12704	sulphate-conjugate-3-methoxy-acetaminophen [e] ⇔ 		Extracellular ⇔ 
+MAR12706	simvastatin dihydroxy acid form [e] ⇔ 		Extracellular ⇔ 
+MAR12707	sulphate-conjugate of thiomethyl-acetaminophen [e] ⇔ 		Extracellular ⇔ 
+MAR12710	taurine conjugate of S-ibuprofen [e] ⇔ 		Extracellular ⇔ 
+MAR12715	Torasemide-M3 [e] ⇔ 		Extracellular ⇔ 
+MAR12718	thiomethyl-sulphoxide-acetaminophen-glucuronide [e] ⇔ 		Extracellular ⇔ 
+MAR12719	thiomethyl-sulphoxide-acetaminophen-sulphate [e] ⇔ 		Extracellular ⇔ 
+MAR13030	1-alpha,25-dihydroxyvitamin D2 [e] ⇔ 		Extracellular ⇔ 
+MAR13031	2-arachidonoylglycerol [e] ⇔ 		Extracellular ⇔ 
+MAR13034	fatty acid-chylomicron pool [e] ⇔ 		Extracellular ⇔ 
+MAR13038	1-acylglycerol-VLDL pool [e] ⇔ 		Extracellular ⇔ 
+MAR13041	(11Z,14Z)-eicosadienoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13042	(11Z,14Z,17Z)-eicosatrienoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13043	(13Z)-eicosenoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13045	(13Z,16Z)-docosadienoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13046	(7Z)-octadecenoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13048	10,13,16,19-docosatetraenoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13049	10,13,16-docosatriynoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13050	12,15,18,21-tetracosatetraenoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13051	13,16,19-docosatrienoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13053	8,11-eicosadienoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13055	9-heptadecylenic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13059	nonadecylic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13060	physeteric acid [e] ⇔ 		Extracellular ⇔ 
+MAR13061	tricosanoic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13063	ximenic acid [e] ⇔ 		Extracellular ⇔ 
+MAR13065	bile-PC pool [e] ⇔ 		Extracellular ⇔ 
+MAR13067	retinyl palmitate [e] ⇔ 		Extracellular ⇔ 
+MAR13069	guanidine [e] ⇔ 		Extracellular ⇔ 
+MAR13070	metformin [e] ⇔ 		Extracellular ⇔ 
+MAR13071	quinidine [e] ⇔ 		Extracellular ⇔ 
+MAR13072	Mg2+ [e] ⇔ 		Extracellular ⇔ 
+MAR20180	(2R)-pristanic acid [e] ⇔ 		Extracellular ⇔ 

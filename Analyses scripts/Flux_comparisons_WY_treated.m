@@ -79,7 +79,7 @@ subsystem_comparison = table(active_subsystems, subsystem_normalized(:,1), ...
     subsystem_normalized(:,2), subsystem_normalized(:,3), 'VariableNames', ...
     ['Subsystem', stages]);
 
-writetable(subsystem_comparison, 'WY_treated_subsystem_comparisons.csv');
+writetable(subsystem_comparison, 'output/WY_treated_subsystem_comparisons_recon1_current.csv');
 
 %saveas(gcf, 'Subsystem_heatmap_normalized.png');
 %saveas(gcf, 'Subsystem_heatmap_normalized.fig');
@@ -97,6 +97,70 @@ h2.CellLabelColor = 'none';
 
 saveas(gcf, 'Subsystem_heatmap_absolute.png');
 saveas(gcf, 'Subsystem_heatmap_absolute.fig');
+
+%% ===== WY vs Vehicle: same pipeline as the stage and efficiency analyses =====
+if ~exist('Msub','var') || ~exist('isTr','var')
+    nRxn = numel(model0.rxns); nSub = numel(all_subsystems);
+    MemL = false(nRxn, nSub);
+    for j = 1:nRxn
+        s = model0.subSystems{j}; if ~iscell(s), s = {char(s)}; end
+        MemL(j,:) = ismember(all_subsystems', s);
+    end
+    Msub = double(MemL);
+    trCols = contains(lower(all_subsystems),'transport') | contains(lower(all_subsystems),'exchange');
+    isTr = startsWith(model0.rxns,'EX_') | any(MemL(:,trCols),2);
+end
+
+stagesW = {'Vehicle','WY','HI'};
+FallW   = cell2mat({fluxr16Veh, fluxr16WY, fluxr1hi});
+iHI_W = 3;  iC_W = [1 2];
+actThr = 0.1;                                    % same as stages and efficiency; try 0.01 as a check
+slog = @(x) sign(x).*log1p(abs(x));
+
+VW = struct();
+VW.A_abs = Msub' * abs(FallW);
+useSubW  = ~cellfun(@isempty, all_subsystems) & max(VW.A_abs,[],2) > actThr;
+VW.B_frac      = VW.A_abs ./ sum(abs(FallW),1);
+VW.C_frac_noTr = (Msub(~isTr,:)' * abs(FallW(~isTr,:))) ./ sum(abs(FallW(~isTr,:)),1);
+VW.F_rowmax    = VW.A_abs ./ max(VW.A_abs,[],2);  VW.F_rowmax(isnan(VW.F_rowmax)) = 0;
+fprintf('Subsystems included (threshold %.2f): %d\n', actThr, sum(useSubW));
+
+% ---- Subsystem-level metrics vs HI ----
+vsel = {'A_abs','B_frac','C_frac_noTr','F_rowmax'};
+rows = {};
+for v = 1:numel(vsel)
+    X = VW.(vsel{v})(useSubW,:);  r = X(:,iHI_W);
+    for k = iC_W
+        x = X(:,k);  nz = (x~=0)|(r~=0);
+        rows(end+1,:) = {vsel{v}, stagesW{k}, norm(x-r), norm(slog(x)-slog(r)), ...
+            1 - dot(x,r)/(norm(x)*norm(r)), corr(x(nz), r(nz), 'Type','Spearman'), sum(nz)}; %#ok<SAGROW>
+    end
+end
+SubWY = cell2table(rows,'VariableNames', ...
+    {'Variant','Condition','Euclid','Euclid_slog','Cosine_dist','Spearman_rho','nSubsystems'});
+disp(SubWY)
+writetable(SubWY,'output/WY_subsystem_metrics_by_variant.csv');
+
+% ---- Reaction-level metrics vs HI (same definitions as the stage analysis) ----
+ref = fluxr1hi;  rowsR = {};
+for c = 1:2
+    x = FallW(:,c);  nz = (x~=0)|(ref~=0);
+    rowsR(end+1,:) = {stagesW{c}, norm(x-ref), norm(slog(x)-slog(ref)), ...
+        corr(x(nz), ref(nz), 'Type','Spearman')}; %#ok<SAGROW>
+end
+RxnWY = cell2table(rowsR,'VariableNames',{'Condition','Euclid','Euclid_slog','Spearman_rho'});
+disp(RxnWY)
+writetable(RxnWY,'output/WY_reaction_metrics.csv');
+
+% ---- Direct WY vs Vehicle difference (the more relevant readout for a treatment) ----
+x = FallW(:,2); y = FallW(:,1);  nz = (x~=0)|(y~=0);
+fprintf('\nWY vs Vehicle, reaction level: slog Euclid %.3f | Spearman %.3f\n', ...
+    norm(slog(x)-slog(y)), corr(x(nz), y(nz), 'Type','Spearman'));
+A = VW.A_abs(useSubW,:);
+d = A(:,2) - A(:,1);                              % WY minus Vehicle, summed |flux|
+[~,o] = sort(abs(d),'descend');  nm = all_subsystems(useSubW);
+disp(table(nm(o(1:min(10,end))), A(o(1:min(10,end)),1), A(o(1:min(10,end)),2), d(o(1:min(10,end))), ...
+    'VariableNames',{'Subsystem','Vehicle','WY','WY_minus_Vehicle'}))
 
 %% Step 5: Compare S6 vs HI subsystems specifically
 
@@ -216,8 +280,8 @@ figure('Position', [100, 100, 1000, 800]);
 
 % Plot PC1 vs PC2
 colors_stages = [
-    1 0 1;         % WY - magenta
-    0 1 1;         % Vehicle - cyan
+    1 0 1;         % Vehicle - magenta
+    0 1 1;         % WY - cyan
     0 0 0          % HI - black
 ];
 
@@ -234,8 +298,12 @@ legend('Location', 'best');
 grid on;
 hold off;
 
-saveas(gcf, 'Subsystem_PCA.png');
-saveas(gcf, 'Subsystem_PCA.fig');
+PCA_stages_subSystems = table(subsys_scores(:, 1), subsys_scores(:, 2), 'RowNames', {'Vehicle', 'WY', 'HI'});
+PCA_explained_subSystems = table(subsys_explained(1:2), 'RowNames', {'PC1', 'PC2'});
+excelfile = 'output/RECON1_PCA_WY_subsystems.xlsx';
+writetable(PCA_stages_subSystems, excelfile, 'Sheet', 'Sheet1', 'WriteRowNames', true);
+writetable(PCA_explained_subSystems, excelfile, 'Sheet', 'Sheet2', 'WriteRowNames', true);
+
 
 %% Step 9: Identify subsystems driving PC1 and PC2
 

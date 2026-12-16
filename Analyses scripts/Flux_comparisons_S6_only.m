@@ -77,7 +77,7 @@ h1.CellLabelColor = 'none';
 subsystem_comparison = [table(active_subsystems, 'VariableNames', ...
     {'Subsystem'}), array2table(subsystem_normalized, 'VariableNames', stages)];
 
-writetable(subsystem_comparison, 'S6gb_subsystem_comparisons.csv');
+writetable(subsystem_comparison, 'output/S6gb_subsystem_comparisons_iHuman_atpc100.csv');
 
 saveas(gcf, 'Subsystem_heatmap_normalized.png');
 saveas(gcf, 'Subsystem_heatmap_normalized.fig');
@@ -95,6 +95,34 @@ h2.CellLabelColor = 'none';
 
 saveas(gcf, 'Subsystem_heatmap_absolute.png');
 saveas(gcf, 'Subsystem_heatmap_absolute.fig');
+
+%% ===== S6 good vs bad: same pipeline as the stage analysis =====
+stagesE = {'S6g','S6b','HI'};
+FallE   = cell2mat({fluxr16g, fluxr16b, fluxr1hi});
+iHI_E = 3;  iC_E = [1 2];
+slog = @(x) sign(x).*log1p(abs(x));
+
+VE = struct();
+VE.A_abs = Msub' * abs(FallE);
+useSubE  = ~cellfun(@isempty, all_subsystems) & max(VE.A_abs,[],2) > activity_threshold;
+VE.B_frac      = VE.A_abs ./ sum(abs(FallE),1);
+VE.C_frac_noTr = (Msub(~isTr,:)' * abs(FallE(~isTr,:))) ./ sum(abs(FallE(~isTr,:)),1);
+VE.F_rowmax    = VE.A_abs ./ max(VE.A_abs,[],2);  VE.F_rowmax(isnan(VE.F_rowmax)) = 0;
+fprintf('Subsystems included: %d\n', sum(useSubE));
+
+vsel = {'A_abs','B_frac','C_frac_noTr','F_rowmax'};
+rows = {};
+for v = 1:numel(vsel)
+    X = VE.(vsel{v})(useSubE,:);  r = X(:,iHI_E);
+    for k = iC_E
+        x = X(:,k);  nz = (x~=0)|(r~=0);
+        rows(end+1,:) = {vsel{v}, stagesE{k}, norm(x-r), norm(slog(x)-slog(r)), ...
+            1 - dot(x,r)/(norm(x)*norm(r)), corr(x(nz), r(nz), 'Type','Spearman')}; %#ok<SAGROW>
+    end
+end
+SubGB = cell2table(rows,'VariableNames',{'Variant','Condition','Euclid','Euclid_slog','Cosine_dist','Spearman_rho'});
+disp(SubGB)
+writetable(SubGB,'output/S6gb_subsystem_metrics_by_variant.csv');
 
 %% Step 5: Compare S6 vs HI subsystems specifically
 
@@ -232,8 +260,11 @@ legend('Location', 'best');
 grid on;
 hold off;
 
-saveas(gcf, 'Subsystem_PCA.png');
-saveas(gcf, 'Subsystem_PCA.fig');
+PCA_stages_subSystems = table(subsys_scores(:, 1), subsys_scores(:, 2), 'RowNames', {'S6g', 'S6b', 'HI'});
+PCA_explained_subSystems = table(subsys_explained(1:2), 'RowNames', {'PC1', 'PC2'});
+excelfile = 'output/RECON1_PCA_6gb_subsystems.xlsx';
+writetable(PCA_stages_subSystems, excelfile, 'Sheet', 'Sheet1', 'WriteRowNames', true);
+writetable(PCA_explained_subSystems, excelfile, 'Sheet', 'Sheet2', 'WriteRowNames', true);
 
 %% Step 9: Identify subsystems driving PC1 and PC2
 

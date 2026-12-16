@@ -3,7 +3,9 @@ function [fluxstate_gurobi,grate, solverobj, inconsistencies, model] =  constrai
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 if (~exist('mode','var')) || (isempty(mode))
     mode = 1;
-    fprintf('Input is specified as REACTIONS \n')
+    fprintf('Input is specified as REACTIONS \n');
+    fprintf('On-Rxns: %d - Off-Rxns: %d \n', length(onreactions), length(offreactions));
+    fprintf('Rho: %d - Kappa: %d \n', rho, kappa);
 end
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 if mode == 0 % genes

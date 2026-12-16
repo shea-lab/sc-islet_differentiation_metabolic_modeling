@@ -102,7 +102,7 @@ fprintf('Sorted by: %s\n', sort_metric);
 disp(S6_HI_comparison(1:min(25, height(S6_HI_comparison)), {'Reaction_ID', 'Reaction_Name', 'Subsystem', 'S6_Flux', 'HI_Flux', 'Difference', 'Normalized_Difference', sort_metric}));
 
 % Save comparison
-writetable(S6_HI_comparison, 'S6_vs_HI_reaction_comparison.csv');
+writetable(S6_HI_comparison, 'output/S6_vs_HI_reaction_comparison_recon1_biomass.csv');
 
 %% Step 5a: Identify reactions with largest directional differences WY vs Vehicle (sign-aware)
 
@@ -500,44 +500,142 @@ for i = 1:min(10, length(unique_subsystems))  % Show top 10 subsystems
     end
 end
 
-%% Step 13: Volcano plot (S6 vs HI)
 
-% Calculate statistical significance (if you have replicates, otherwise just plot difference)
-% For now, we'll just plot magnitude of change vs flux level
-figure('Position', [100, 100, 1000, 800]);
 
-mean_flux = mean(abs([s6_hi_comparison.S6_Flux, s6_hi_comparison.HI_Flux]), 2);
-fold_change = log2(abs(s6_hi_comparison.S6_Flux) ./ (abs(s6_hi_comparison.HI_Flux) + 1e-9));
 
-% Replace infinite values
-fold_change(isinf(fold_change)) = sign(fold_change(isinf(fold_change))) * 10;
+%% Enhanced Volcano Plot: Normalized Difference vs Scaled Flux
 
-scatter(fold_change, mean_flux, 30, 'filled', 'MarkerFaceAlpha', 0.5);
-xlabel('Log2 Fold Change (S6/HI)');
-ylabel('Mean Absolute Flux');
-title('Volcano-style Plot: Reaction Changes S6 vs HI');
-grid on;
+% Calculate normalized difference (already in your code)
+norm_diff_original = s6_hi_diff / max(abs(s6_hi_diff));
 
-% Highlight top reactions
-top_to_highlight = 15;
+% Create directional normalized difference based on Step 5a logic
+% S6 "greater" in direction: abs(S6_flux) > abs(HI_flux)
+S6_greater_mask = (abs(S6_HI_comparison.S6_Flux) > abs(S6_HI_comparison.HI_Flux));
+% S6 "less" in direction: abs(S6_flux) < abs(HI_flux)
+S6_less_mask = (abs(S6_HI_comparison.S6_Flux) < abs(S6_HI_comparison.HI_Flux));
+
+% Create directional normalized difference
+% Positive for S6_greater, negative for S6_less
+norm_diff = S6_HI_comparison.Abs_Normalized_Difference;
+norm_diff(S6_less_mask) = -norm_diff(S6_less_mask);
+
+% Calculate log10 of mean absolute flux
+mean_abs_flux = mean(abs([S6_HI_comparison.S6_Flux, S6_HI_comparison.HI_Flux]), 2);
+log_mean_flux = log10(mean_abs_flux + 1e-9);  % Add small constant to avoid log(0)
+
+% Identify top 15 reactions on each side using Step 5a logic
+% S6 greater: highest Abs_Normalized_Difference where abs(S6) > abs(HI)
+S6_greater_indices = find(S6_greater_mask);
+[~, sort_idx] = sort(S6_HI_comparison.Abs_Normalized_Difference(S6_greater_indices), 'descend');
+top15_S6_greater = S6_greater_indices(sort_idx(1:min(15, length(sort_idx))));
+
+% S6 less: highest Abs_Normalized_Difference where abs(S6) < abs(HI)
+S6_less_indices = find(S6_less_mask);
+[~, sort_idx] = sort(S6_HI_comparison.Abs_Normalized_Difference(S6_less_indices), 'descend');
+top15_S6_less = S6_less_indices(sort_idx(1:min(15, length(sort_idx))));
+
+% Create the volcano plot
+figure('Position', [100, 100, 1200, 900]);
 hold on;
-scatter(fold_change(1:top_to_highlight), mean_flux(1:top_to_highlight), ...
-        80, 'r', 'filled', 'MarkerEdgeColor', 'k');
+
+% Plot all points in gray
+scatter(norm_diff, log_mean_flux, 40, [0.7 0.7 0.7], 'filled', ...
+    'MarkerFaceAlpha', 0.4, 'DisplayName', 'All reactions');
+
+% Highlight top 15 S6 > HI (positive side) in blue
+scatter(norm_diff(top15_S6_greater), log_mean_flux(top15_S6_greater), ...
+    40, [0.2 0.4 0.8], 'filled', 'MarkerEdgeColor', 'k', 'LineWidth', 1, ...
+    'DisplayName', 'Top 15 S6 > HI');
+
+% Highlight top 15 S6 < HI (negative side) in red
+scatter(norm_diff(top15_S6_less), log_mean_flux(top15_S6_less), ...
+    40, [0.8 0.2 0.2], 'filled', 'MarkerEdgeColor', 'k', 'LineWidth', 1, ...
+    'DisplayName', 'Top 15 S6 < HI');
+
+% Add labels for highlighted points
+% For S6 > HI
+for i = 1:length(top15_S6_greater)
+    idx = top15_S6_greater(i);
+    text(norm_diff(idx), log_mean_flux(idx), ...
+        ['  ' S6_HI_comparison.Reaction_ID{idx}], ...
+        'FontSize', 8, 'Color', [0.2 0.4 0.8], 'FontWeight', 'bold');
+end
+
+% For S6 < HI
+for i = 1:length(top15_S6_less)
+    idx = top15_S6_less(i);
+    text(norm_diff(idx), log_mean_flux(idx), ...
+        ['  ' S6_HI_comparison.Reaction_ID{idx}], ...
+        'FontSize', 8, 'Color', [0.8 0.2 0.2], 'FontWeight', 'bold');
+end
+
+% Add vertical line at x=0
+y_limits = ylim;
+plot([0 0], y_limits, 'k--', 'LineWidth', 1.5, 'HandleVisibility', 'off');
+
+% Labels and formatting
+xlabel('Normalized Difference (S6 - HI) / max|Difference|', 'FontSize', 12, 'FontWeight', 'bold');
+ylabel('log_{10}(Mean Absolute Flux)', 'FontSize', 12, 'FontWeight', 'bold');
+title('Volcano Plot: Flux Changes Between S6 and HI', 'FontSize', 14, 'FontWeight', 'bold');
+legend('Location', 'best', 'FontSize', 10);
+grid on;
+box on;
+set(gca, 'FontSize', 11);
+
 hold off;
 
-saveas(gcf, 'Reaction_volcano_plot_S6_HI.png');
-saveas(gcf, 'Reaction_volcano_plot_S6_HI.fig');
+% Save the figure
+saveas(gcf, 'Volcano_plot_normalized_diff_scaled_flux.png');
+saveas(gcf, 'Volcano_plot_normalized_diff_scaled_flux.fig');
 
-%% Summary
-fprintf('\n=== Reaction-level analysis complete ===\n');
-fprintf('Generated figures:\n');
-fprintf('  - Top_differential_reactions_S6_HI.png\n');
-fprintf('  - Reaction_heatmap_top_variable.png\n');
-fprintf('  - Reaction_PCA.png\n');
-fprintf('  - Key_reactions_developmental_progression.png\n');
-fprintf('  - Reaction_volcano_plot_S6_HI.png\n');
-fprintf('\nGenerated data files:\n');
-fprintf('  - S6_vs_HI_reaction_comparison.csv\n');
-fprintf('  - Reaction_summary_statistics.csv\n');
-fprintf('  - Reaction_PC1_drivers.csv\n');
-fprintf('  - Reaction_PC2_drivers.csv\n');
+%% Export Volcano Plot Data for GraphPad Prism
+
+% Create a comprehensive table with all plotting information
+volcano_export = table();
+
+% Add basic identifiers
+volcano_export.Reaction_ID = S6_HI_comparison.Reaction_ID;
+volcano_export.Reaction_Name = S6_HI_comparison.Reaction_Name;
+volcano_export.Subsystem = S6_HI_comparison.Subsystem;
+
+% Add the plot coordinates
+volcano_export.X_NormDiff = norm_diff;  % X-axis: normalized difference
+volcano_export.Y_LogMeanFlux = log_mean_flux;  % Y-axis: log10(mean flux)
+
+% Add flux values for reference
+volcano_export.S6_Flux = S6_HI_comparison.S6_Flux;
+volcano_export.HI_Flux = S6_HI_comparison.HI_Flux;
+volcano_export.Abs_Normalized_Difference = S6_HI_comparison.Abs_Normalized_Difference;
+
+% Create categorical labels for highlighting
+point_category = repmat({'All reactions'}, height(S6_HI_comparison), 1);
+point_category(top15_S6_greater) = {'Top 15 S6 > HI'};
+point_category(top15_S6_less) = {'Top 15 S6 < HI'};
+volcano_export.Category = point_category;
+
+% Add color codes for GraphPad (RGB values 0-255)
+color_codes = repmat({'180,180,180'}, height(S6_HI_comparison), 1);  % Gray for all
+color_codes(top15_S6_greater) = {'51,102,204'};  % Blue for S6 > HI
+color_codes(top15_S6_less) = {'204,51,51'};  % Red for S6 < HI
+volcano_export.Color_RGB = color_codes;
+
+% Add a label flag (1 = show label, 0 = no label)
+show_label = zeros(height(S6_HI_comparison), 1);
+show_label(top15_S6_greater) = 1;
+show_label(top15_S6_less) = 1;
+volcano_export.Show_Label = show_label;
+
+% Sort by category to organize the data
+volcano_export = sortrows(volcano_export, 'Category');
+
+% Save the complete dataset
+writetable(volcano_export, 'output/Volcano_plot_data_complete.csv');
+
+% Also create separate files for each category (easier for GraphPad import)
+all_reactions = volcano_export(strcmp(volcano_export.Category, 'All reactions'), :);
+top_S6_greater = volcano_export(strcmp(volcano_export.Category, 'Top 15 S6 > HI'), :);
+top_S6_less = volcano_export(strcmp(volcano_export.Category, 'Top 15 S6 < HI'), :);
+
+writetable(all_reactions, 'output/Volcano_all_reactions.csv');
+writetable(top_S6_greater, 'output/Volcano_top15_S6_greater.csv');
+writetable(top_S6_less, 'output/Volcano_top15_S6_less.csv');

@@ -1,0 +1,42 @@
+Subsystem,S6g,S6b,HI
+"Alanine, aspartate and glutamate metabolism",0.904011997510046,1,0.936443719062664
+"Amino sugar and nucleotide sugar metabolism",0.326164862321468,1,0
+"Aminoacyl-tRNA biosynthesis",0.154238610171262,1,0
+"Arginine and proline metabolism",0.339540122152863,1,0.227543678544699
+"Ascorbate and aldarate metabolism",0.00358809919595724,1,0
+"Bile acid biosynthesis",0.508094673117872,1,0.375435044930682
+"Butanoate metabolism",0.0193548387089957,1,0
+"Carnitine shuttle (cytosolic)",0.0204822154606141,1,0
+"Carnitine shuttle (mitochondrial)",0.0313290050947101,1,0
+"Cholesterol biosynthesis 1 (Bloch pathway)",0.636200716857743,1,0
+"Cholesterol metabolism",0.421298458677924,1,0
+"Cysteine and methionine metabolism",1,0.676351156338957,0.93093772026823
+"Exchange/demand reactions",0.475064964699713,1,0.271797639961189
+"Fatty acid biosynthesis",0.442973332171788,1,0
+"Fatty acid biosynthesis (even-chain)",0.283591927620564,1,0
+"Fatty acid oxidation",0.151660694668921,1,0
+"Folate metabolism",0.968671780815229,0.569545772222578,1
+"Fructose and mannose metabolism",0.395534532379669,1,0.0316713389400686
+"Galactose metabolism",0.276699026657091,1,0
+"Glutathione metabolism",1,1,0.990099009898993
+"Glycine, serine and threonine metabolism",1,0.969152602044064,0.98077327696976
+"Glycolysis / Gluconeogenesis",0.329225477944804,1,0.0843132091110735
+"Histidine metabolism",0.997139999999644,0.62713879971288,1
+"Lipoic acid metabolism",0.187317736357925,1,0.209317413559315
+"Lysine metabolism",0.493552980131759,0.0791520497235356,1
+"Miscellaneous",0.058793152452438,1,0
+"N-glycan metabolism",0.622047244094488,1,0
+"Nucleotide metabolism",0.128594454387591,1,0.107075241817632
+"Oxidative phosphorylation",0.633849044651322,1,0.805650581960037
+"Pentose phosphate pathway",1,0.546771078341783,0.996951727722151
+"Phenylalanine metabolism",1,0.132175004716107,0.256226614200853
+"Phenylalanine, tyrosine and tryptophan biosynthesis",1,0.11637303643926,0.662111551012848
+"Purine metabolism",0.754384656606983,1,0.709693110556242
+"Pyrimidine metabolism",0.607716773048409,1,0
+"Pyruvate metabolism",1,0.33151724207246,0.828765758004098
+"Sphingolipid metabolism",0.178247808008453,1,0
+"Thiamine metabolism",0.0181621414726554,1,0
+"Transport reactions",0.602815520834041,1,0.610815510567618
+"Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism",1,0.660039809332527,0.977502266676516
+"Valine, leucine, and isoleucine metabolism",1,0.137421735878306,0.498866575140867
+"Vitamin C metabolism",0,1,0

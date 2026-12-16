@@ -91,7 +91,7 @@ WY_Veh_comparison = table(active_reactions, ...
                                          'Percent_Change', 'Z_Score', 'Scaled_Difference'}); %These are your options for sorting
 
 % Indicate sort method here (default is absolute normalized difference)
-sort_metric = 'Abs_Normalized_Difference' % options are listed above
+sort_metric = 'Abs_Normalized_Difference'; % options are listed above
 
 % Sort based on chosen metrix
 WY_Veh_comparison = sortrows(WY_Veh_comparison, sort_metric, 'descend');
@@ -101,7 +101,7 @@ fprintf('Sorted by: %s\n', sort_metric);
 disp(WY_Veh_comparison(1:min(25, height(WY_Veh_comparison)), {'Reaction_ID', 'Reaction_Name', 'Subsystem', 'WY_Flux', 'Veh_Flux', 'Difference', 'Normalized_Difference', sort_metric}));
 
 % Save comparison
-writetable(WY_Veh_comparison, 'WY_vs_Veh_reaction_comparison.csv');
+writetable(WY_Veh_comparison, 'output/WY_vs_Veh_reaction_comparison_iHuman_atpc_current.csv');
 
 %% Step 5a: Identify reactions with largest differences in either directions (again this is functionally useless)
 

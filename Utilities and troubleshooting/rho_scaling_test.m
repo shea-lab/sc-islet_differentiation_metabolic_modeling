@@ -1,9 +1,9 @@
-% --- Parameters (set these appropriately) ---
+% --- Parameters ---
 kappa_val = 1e-3;  % Fixed kappa value
 rho_list = [1, 10, 100, 1000, 10000, 100000];
 nR = numel(rho_list);
 
-% place-holder inputs you already have
+% place-holder inputs
 onreactions = onreactionsS6_r; % from your workspace
 offreactions = offreactionsS6_r; % from your workspace
 epsilon = ones(size(onreactions))*1e-3;

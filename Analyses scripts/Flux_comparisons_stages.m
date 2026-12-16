@@ -61,6 +61,7 @@ subsystem_table_active = subsystem_table(active_subsystems_mask, :);
 fprintf('Active subsystems (flux > %.2f): %d/%d\n', ...
         activity_threshold, sum(active_subsystems_mask), length(all_subsystems));
 
+
 %% Step 3: Heatmap of subsystem activity across stages
 
 figure('Position', [100, 100, 1200, 800]);
@@ -80,7 +81,7 @@ h1.CellLabelColor = 'none';
 subsystem_comparison = [table(active_subsystems, 'VariableNames', ...
     {'Subsystem'}), array2table(subsystem_normalized, 'VariableNames', stages)];
 
-writetable(subsystem_comparison, 'Stages_subsystem_comparisons.csv');
+writetable(subsystem_comparison, 'output/Stages_subsystem_comparisons_BioMass_Recon1.csv');
 
 
 %saveas(gcf, 'Subsystem_heatmap_normalized.png');
@@ -100,6 +101,94 @@ h2.CellLabelColor = 'none';
 saveas(gcf, 'Subsystem_heatmap_absolute.png');
 saveas(gcf, 'Subsystem_heatmap_absolute.fig');
 
+%% ===== QUANT 1: SUBSYSTEM SUMMARY VARIANTS =====
+Fall = cell2mat(flux_arrays);                       % nRxn x 8, columns follow `stages`
+nRxn = numel(model0.rxns);  nSub = numel(all_subsystems);
+iHI = find(strcmp(stages,'HI'));
+iSt = setdiff(1:numel(stages), iHI);
+iS6 = find(strcmp(stages,'S6'));
+
+% reaction x subsystem membership (one matrix replaces your nested loops)
+MemL = false(nRxn, nSub);
+for j = 1:nRxn
+    s = model0.subSystems{j};
+    if ~iscell(s), s = {char(s)}; end
+    MemL(j,:) = ismember(all_subsystems', s);
+end
+Msub = double(MemL);
+fprintf('Reactions in >1 subsystem: %d | in none: %d\n', sum(sum(MemL,2)>1), sum(sum(MemL,2)==0));
+
+% exchange/transport mask (check these counts look right)
+isEx_all = startsWith(model0.rxns,'EX_');
+trCols = contains(lower(all_subsystems),'transport') | contains(lower(all_subsystems),'exchange');
+isTr = isEx_all | any(MemL(:,trCols),2);
+fprintf('Exchange flagged: %d | exchange/transport total: %d\n', sum(isEx_all), sum(isTr));
+
+useSub = active_subsystems_mask & ~cellfun(@isempty, all_subsystems);
+
+subsum = @(F,keep) (Msub(keep,:)' * abs(F(keep,:)));
+V = struct();
+V.A_abs       = subsum(Fall, true(nRxn,1));                         % raw sums (your Step 1)
+V.B_frac      = V.A_abs ./ sum(abs(Fall),1);                        % within-stage fraction
+V.C_frac_noTr = subsum(Fall,~isTr) ./ sum(abs(Fall(~isTr,:)),1);    % fraction, no exchange/transport
+V.D_perRxn    = V.A_abs ./ max(sum(Msub,1)',1);                     % mean |flux| per reaction
+lg = log(V.B_frac(useSub,:) + 1e-6);                                % CLR (pseudocount is arbitrary)
+V.E_clr       = nan(nSub, size(Fall,2));  V.E_clr(useSub,:) = lg - mean(lg,1);
+rm = max(V.A_abs,[],2);
+V.F_rowmax    = V.A_abs ./ rm;  V.F_rowmax(isnan(V.F_rowmax)) = 0;  % what your figures show
+
+%% ===== QUANT 2: SUBSYSTEM DISTANCE TO HI, BY VARIANT =====
+vn = fieldnames(V);
+Dsub = nan(numel(iSt), numel(vn));
+for v = 1:numel(vn)
+    X = V.(vn{v})(useSub,:);
+    for k = 1:numel(iSt), Dsub(k,v) = norm(X(:,iSt(k)) - X(:,iHI)); end
+end
+disp(array2table(Dsub,'VariableNames',vn,'RowNames',stages(iSt)))
+
+% Do the variants agree on the ORDER of stages? (distances differ in scale, so compare ranks only)
+disp(array2table(corr(Dsub,'Type','Spearman'),'VariableNames',vn,'RowNames',vn))
+writetable(array2table(Dsub,'VariableNames',vn,'RowNames',stages(iSt)), ...
+    'output/subsystem_distance_by_variant_biomass.csv','WriteRowNames',true);
+
+% ===== QUANT 2b: SUBSYSTEM-LEVEL SIMILARITY, ADDITIONAL METRICS =====
+slog = @(x) sign(x).*log1p(abs(x));
+vsel = {'A_abs','B_frac','C_frac_noTr','F_rowmax'};      % skip D and E, which were unstable
+rows = {};
+for v = 1:numel(vsel)
+    X = V.(vsel{v})(useSub,:);  r = X(:,iHI);
+    for k = 1:numel(iSt)
+        x = X(:,iSt(k));
+        nz = (x~=0)|(r~=0);
+        rows(end+1,:) = {vsel{v}, stages{iSt(k)}, ...
+            norm(x-r), norm(slog(x)-slog(r)), ...
+            1 - dot(x,r)/(norm(x)*norm(r)), ...
+            corr(x(nz), r(nz), 'Type','Spearman')}; %#ok<SAGROW>
+    end
+end
+Sub2 = cell2table(rows,'VariableNames',{'Variant','Stage','Euclid','Euclid_slog','Cosine_dist','Spearman_rho'});
+disp(Sub2)
+writetable(Sub2,'output/subsystem_metrics_by_variant_biomass.csv');
+
+% Which stage is closest under each variant and metric?
+for v = 1:numel(vsel)
+    T = Sub2(strcmp(Sub2.Variant,vsel{v}),:);
+    [~,a] = min(T.Euclid); [~,b] = min(T.Euclid_slog); [~,c] = min(T.Cosine_dist); [~,d] = max(T.Spearman_rho);
+    fprintf('%-12s closest: Euclid=%s | slog=%s | cosine=%s | Spearman=%s\n', ...
+        vsel{v}, T.Stage{a}, T.Stage{b}, T.Stage{c}, T.Stage{d});
+end
+
+%% ===== QUANT 3: S6-vs-HI DIRECTION ACROSS VARIANTS =====
+vars = {'B_frac','C_frac_noTr','D_perRxn','E_clr'};
+dm = nan(nSub, numel(vars));
+for v = 1:numel(vars), dm(:,v) = V.(vars{v})(:,iS6) - V.(vars{v})(:,iHI); end
+sgn = sign(dm);
+robust = all(sgn == sgn(:,1), 2) & sgn(:,1) ~= 0;
+Rb = table(all_subsystems(useSub), dm(useSub,1), dm(useSub,2), dm(useSub,3), dm(useSub,4), ...
+    robust(useSub), 'VariableNames', [{'Subsystem'}, vars, {'SameSignAllVariants'}]);
+fprintf('%d/%d subsystems have the same S6-vs-HI direction in all variants\n', ...
+    sum(robust(useSub)), sum(useSub));
+writetable(Rb,'output/subsystem_biomass_variant_robustness.csv');
 %% Step 5: Compare S6 vs HI subsystems specifically
 
 % Calculate fold changes S6 vs HI
@@ -252,8 +341,11 @@ legend('Location', 'best');
 grid on;
 hold off;
 
-saveas(gcf, 'Subsystem_PCA.png');
-saveas(gcf, 'Subsystem_PCA.fig');
+PCA_stages_subSystems = table(subsys_scores(:, 1), subsys_scores(:, 2), 'RowNames', {'S0', 'S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'HI'});
+PCA_explained_subSystems = table(subsys_explained(1:2), 'RowNames', {'PC1', 'PC2'});
+excelfile = 'output/RECON1_PCA_subsystems.xlsx';
+writetable(PCA_stages_subSystems, excelfile, 'Sheet', 'Sheet1', 'WriteRowNames', true);
+writetable(PCA_explained_subSystems, excelfile, 'Sheet', 'Sheet2', 'WriteRowNames', true);
 
 %% Step 9: Identify subsystems driving PC1 and PC2
 
@@ -304,7 +396,7 @@ cg = clustergram(subsystem_table_active{:,:}, ...
                 'Standardize', 'row');  % Standardize by row to see patterns
 
 % Note: clustergram creates its own figure, can't use saveas directly
-% To save, use: print(gcf, 'Subsystem_clustergram.png', '-dpng', '-r300');
+print(gcf, 'Subsystem_clustergram.png', '-dpng', '-r300');
 
 fprintf('\n=== Subsystem analysis complete ===\n');
 fprintf('Generated figures:\n');
